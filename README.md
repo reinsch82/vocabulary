@@ -5,17 +5,17 @@
     <img src="_assets/more.jpg" alt="Logo" width="640" height="auto">
   </a>
   <h3 align="center">Vocabulary Trainer<br>
-  MORE! 1 and MORE! 2</h3>
+  MORE! 1, 2 and 3</h3>
 </div>
 
 Book info:
-* **Titel:** MORE! Workbook 1 and MORE! Workbook 2
+* **Titel:** MORE! Workbook 1, 2 and 3
 * **ISBN:** 978-3-7114-0001-7 (Workbook 1)
 * **Verlag:** Helbling Verlagsgesellschaft mbH
 
 ## About The Project
 
-English - German vocabulary from the books "MORE! 1" and "MORE! 2", sorted by unit (units 1–15 of each workbook), including the picture word files, with an example sentence and its German translation for many entries.
+English - German vocabulary from the books "MORE! 1", "MORE! 2" and "MORE! 3", sorted by unit (units 1–15 of workbooks 1 and 2; units 1 and 3–14 of workbook 3), including the picture word files, with an example sentence and its German translation for many entries.
 
 Help your child or yourself to learn the vocabulary from this book quickly!
 

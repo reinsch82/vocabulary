@@ -1,0 +1,245 @@
+{
+  "name": "More! 3 - UNIT 1",
+  "words": [
+    {
+      "de": "zustimmen",
+      "en": "to agree",
+      "example": "I couldn’t agree more.",
+      "example_de": "Ich könnte nicht mehr zustimmen."
+    },
+    {
+      "de": "gehören",
+      "en": "to belong to",
+      "example": "It probably belonged to my great-grandparents.",
+      "example_de": "Es gehörte wahrscheinlich meinen Urgroßeltern."
+    },
+    {
+      "de": "feiern",
+      "en": "to celebrate",
+      "example": "To celebrate music, I thought I’d share with you my favourite musical facts.",
+      "example_de": "Um die Musik zu feiern, dachte ich, ich teile meine liebsten Musikfakten mit euch."
+    },
+    {
+      "de": "extrem",
+      "en": "extremely",
+      "example": "He was also extremely talented.",
+      "example_de": "Er war auch extrem talentiert."
+    },
+    {
+      "de": "Flöte",
+      "en": "flute",
+      "example": "The oldest musical instrument is the flute.",
+      "example_de": "Das älteste Musikinstrument ist die Flöte."
+    },
+    {
+      "de": "Sänger/Sängerin",
+      "en": "singer",
+      "example": "You can choose from 11 million singers and bands on Spotify.",
+      "example_de": "Auf Spotify kannst du aus 11 Millionen Sängern und Bands wählen."
+    },
+    {
+      "de": "erfolgreich",
+      "en": "successful",
+      "example": "The song was so successful that they even built a statue.",
+      "example_de": "Das Lied war so erfolgreich, dass sie sogar eine Statue bauten."
+    },
+    {
+      "de": "talentiert, begabt",
+      "en": "talented",
+      "example": "She was very talented.",
+      "example_de": "Sie war sehr talentiert."
+    },
+    {
+      "de": "verschütten",
+      "en": "to spill",
+      "example": "I hope she didn’t spill any coffee on it!",
+      "example_de": "Ich hoffe, sie hat keinen Kaffee darauf verschüttet!"
+    },
+    {
+      "de": "ganze/r/s",
+      "en": "whole",
+      "example": "Your driver will drive you behind your favourite star for the whole day.",
+      "example_de": "Dein Fahrer fährt dich den ganzen Tag hinter deinem Lieblingsstar her."
+    },
+    {
+      "de": "Kritiker/Kritikerin",
+      "en": "critic",
+      "example": "Paul Sacks and Sally Green are critics on Superstar.",
+      "example_de": "Paul Sacks und Sally Green sind Kritiker bei Superstar."
+    },
+    {
+      "de": "mutig",
+      "en": "brave",
+      "example": "You’re a brave man.",
+      "example_de": "Du bist ein mutiger Mann."
+    },
+    {
+      "de": "(noch) nicht einmal",
+      "en": "not even",
+      "example": "In fact, you’re not even going to be a background singer.",
+      "example_de": "Tatsächlich wirst du nicht einmal ein Backgroundsänger sein."
+    },
+    {
+      "de": "Anzug",
+      "en": "suit",
+      "example": "Sing at home when you’re not wearing that suit.",
+      "example_de": "Sing zu Hause, wenn du diesen Anzug nicht trägst."
+    },
+    {
+      "de": "unglücklich",
+      "en": "unhappy",
+      "example": "Don’t be too unhappy.",
+      "example_de": "Sei nicht zu unglücklich."
+    },
+    {
+      "de": "verschwenden",
+      "en": "to waste",
+      "example": "Don’t waste our time.",
+      "example_de": "Verschwende nicht unsere Zeit."
+    },
+    {
+      "de": "(sich) fühlen",
+      "en": "to feel",
+      "example": "I feel bad about it.",
+      "example_de": "Ich fühle mich schlecht deswegen."
+    },
+    {
+      "de": "etw. satt haben",
+      "en": "to get tired of sth.",
+      "example": "I never get tired of listening to music.",
+      "example_de": "Ich habe es nie satt, Musik zu hören."
+    },
+    {
+      "de": "Liedtext",
+      "en": "lyrics",
+      "example": "The lyrics in a song should be meaningful.",
+      "example_de": "Der Liedtext eines Songs sollte bedeutungsvoll sein."
+    },
+    {
+      "de": "erfinden, sich ausdenken",
+      "en": "to make up",
+      "example": "I make up special dances for my fans.",
+      "example_de": "Ich denke mir besondere Tänze für meine Fans aus."
+    },
+    {
+      "de": "(Schall-)Platte",
+      "en": "record",
+      "example": "I buy a record every week.",
+      "example_de": "Ich kaufe jede Woche eine Platte."
+    },
+    {
+      "de": "wirken, scheinen",
+      "en": "to seem",
+      "example": "She doesn’t seem to get old.",
+      "example_de": "Sie scheint nicht alt zu werden."
+    },
+    {
+      "de": "mitsingen",
+      "en": "to sing along",
+      "example": "I always sing along to the songs I like.",
+      "example_de": "Ich singe immer bei den Liedern mit, die ich mag."
+    },
+    {
+      "de": "Melodie",
+      "en": "tune",
+      "example": "I like songs with a good tune.",
+      "example_de": "Ich mag Lieder mit einer guten Melodie."
+    },
+    {
+      "de": "Ich kann es nicht ausstehen.",
+      "en": "I can’t stand it.",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Ich habe nichts dagegen.",
+      "en": "I don’t mind (it).",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "mitkommen",
+      "en": "to come along",
+      "example": "James wanted to come along.",
+      "example_de": "James wollte mitkommen."
+    },
+    {
+      "de": "stattfinden",
+      "en": "to take place",
+      "example": "Where did the concert take place?",
+      "example_de": "Wo fand das Konzert statt?"
+    },
+    {
+      "de": "danach, anschließend",
+      "en": "afterwards",
+      "example": "We’ll go to the cinema and afterwards to the restaurant.",
+      "example_de": "Wir gehen ins Kino und danach ins Restaurant."
+    },
+    {
+      "de": "abgesehen von",
+      "en": "apart from",
+      "example": "Apart from his bad taste in music, my dad’s cool.",
+      "example_de": "Abgesehen von seinem schlechten Musikgeschmack ist mein Papa cool."
+    },
+    {
+      "de": "meiner Meinung nach",
+      "en": "in my opinion",
+      "example": "In my opinion, it’s the best they’ve done.",
+      "example_de": "Meiner Meinung nach ist es das Beste, was sie gemacht haben."
+    },
+    {
+      "de": "an etw. interessiert sein",
+      "en": "to be interested in",
+      "example": "He seems to be interested in her music.",
+      "example_de": "Er scheint an ihrer Musik interessiert zu sein."
+    },
+    {
+      "de": "Ich auch nicht.",
+      "en": "Me neither.",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "etw. ausprobieren",
+      "en": "to give sth. a try",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "aufgeben",
+      "en": "to give up",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Vorsingen, Vorsprechen",
+      "en": "audition",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "das Zeug dazu haben",
+      "en": "to have got what it takes",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "es schaffen",
+      "en": "to make it",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "auf dem Weg nach oben sein",
+      "en": "to be on the way up",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "sich bei jdm. wieder melden",
+      "en": "to get back to sb.",
+      "example": "",
+      "example_de": ""
+    }
+  ]
+}

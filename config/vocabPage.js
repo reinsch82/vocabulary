@@ -116,7 +116,7 @@ ${unit.words
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MORE! Word List</title>
-<meta name="description" content="All MORE! 1 and MORE! 2 vocabulary and example sentences, English and German, by unit.">
+<meta name="description" content="All MORE! 1, 2 and 3 vocabulary and example sentences, English and German, by unit.">
 <style>
 ${baseStyle}
   main { max-width: 1080px; margin: 0 auto; padding: 24px 16px 64px; }

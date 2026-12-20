@@ -257,7 +257,7 @@ const trainerPage = (units, start = 'setup') => {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MORE! Trainer</title>
-<meta name="description" content="Practise the MORE! 1 and MORE! 2 vocabulary online with flashcards and spaced repetition.">
+<meta name="description" content="Practise the MORE! 1, 2 and 3 vocabulary online with flashcards and spaced repetition.">
 <style>
 ${baseStyle}${style}
 </style>

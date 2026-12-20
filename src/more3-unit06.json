@@ -1,0 +1,275 @@
+{
+  "name": "More! 3 - UNIT 6",
+  "words": [
+    {
+      "de": "Stadion",
+      "en": "stadium",
+      "example": "This stadium is home to the England national football team.",
+      "example_de": "Dieses Stadion ist die Heimat der englischen Fußballnationalmannschaft."
+    },
+    {
+      "de": "niederbrennen",
+      "en": "to burn down",
+      "example": "The old Globe Theatre burnt down, but there’s a new one.",
+      "example_de": "Das alte Globe Theatre brannte nieder, aber es gibt ein neues."
+    },
+    {
+      "de": "Sammlung",
+      "en": "collection",
+      "example": "This is an art gallery whose collection of modern art is one of the best in the world.",
+      "example_de": "Das ist eine Kunstgalerie, deren Sammlung moderner Kunst eine der besten der Welt ist."
+    },
+    {
+      "de": "Regierung",
+      "en": "government",
+      "example": "It is where the British government meets.",
+      "example_de": "Dort trifft sich die britische Regierung."
+    },
+    {
+      "de": "das Parlament (von Großbritannien)",
+      "en": "the Houses of Parliament",
+      "example": "The government meets at the Houses of Parliament.",
+      "example_de": "Die Regierung trifft sich im Parlament."
+    },
+    {
+      "de": "im Voraus",
+      "en": "in advance",
+      "example": "If you want to avoid the long queues – book in advance.",
+      "example_de": "Wenn du die langen Warteschlangen vermeiden willst – buche im Voraus."
+    },
+    {
+      "de": "fotografieren",
+      "en": "to photograph",
+      "example": "A lot of people photograph these places in London.",
+      "example_de": "Viele Leute fotografieren diese Orte in London."
+    },
+    {
+      "de": "Theaterstück",
+      "en": "play",
+      "example": "You can watch a Shakespeare play at the Globe.",
+      "example_de": "Im Globe kannst du ein Theaterstück von Shakespeare ansehen."
+    },
+    {
+      "de": "Gefängnis",
+      "en": "prison",
+      "example": "It was built in 1078 as a castle, later it was a prison.",
+      "example_de": "Es wurde 1078 als Burg gebaut, später war es ein Gefängnis."
+    },
+    {
+      "de": "anheben, erhöhen",
+      "en": "to raise",
+      "example": "They can raise the bridge for big ships.",
+      "example_de": "Sie können die Brücke für große Schiffe anheben."
+    },
+    {
+      "de": "Rabe",
+      "en": "raven",
+      "example": "The ravens should never leave the Tower of London.",
+      "example_de": "Die Raben sollten den Tower of London niemals verlassen."
+    },
+    {
+      "de": "einen Spaziergang machen",
+      "en": "to take a walk",
+      "example": "Take a walk along the banks of the river.",
+      "example_de": "Mach einen Spaziergang am Flussufer entlang."
+    },
+    {
+      "de": "Theater",
+      "en": "theatre",
+      "example": "There was a round theatre here, where Shakespeare acted.",
+      "example_de": "Hier stand ein rundes Theater, in dem Shakespeare spielte."
+    },
+    {
+      "de": "Ausblick, Aussicht",
+      "en": "view",
+      "example": "The 25-minute ride on the wheel gives you some of the best views of London.",
+      "example_de": "Die 25-minütige Fahrt mit dem Riesenrad bietet dir einige der besten Ausblicke auf London."
+    },
+    {
+      "de": "Besucher/Besucherin",
+      "en": "visitor",
+      "example": "More than 3.5 million visitors take a ride on the wheel each year.",
+      "example_de": "Mehr als 3,5 Millionen Besucher fahren jedes Jahr mit dem Riesenrad."
+    },
+    {
+      "de": "aufregend",
+      "en": "thrilling",
+      "example": "Let’s throw a thrilling party on Thursday.",
+      "example_de": "Lass uns am Donnerstag eine aufregende Party feiern."
+    },
+    {
+      "de": "ungefähr",
+      "en": "approximately",
+      "example": "The Great Plague killed approximately 100,000 people in London.",
+      "example_de": "Die Große Pest tötete ungefähr 100.000 Menschen in London."
+    },
+    {
+      "de": "(aus-)husten",
+      "en": "to cough (up)",
+      "example": "Usual symptoms were fever and coughing up blood.",
+      "example_de": "Übliche Symptome waren Fieber und das Aushusten von Blut."
+    },
+    {
+      "de": "grausam",
+      "en": "cruel",
+      "example": "The Great Plague was a cruel killer.",
+      "example_de": "Die Große Pest war ein grausamer Mörder."
+    },
+    {
+      "de": "leer",
+      "en": "empty",
+      "example": "The streets were empty. There were no people.",
+      "example_de": "Die Straßen waren leer. Es waren keine Menschen da."
+    },
+    {
+      "de": "Fieber",
+      "en": "fever",
+      "example": "If you had the Plague, you also had fever.",
+      "example_de": "Wenn man die Pest hatte, hatte man auch Fieber."
+    },
+    {
+      "de": "berichten, melden",
+      "en": "to report",
+      "example": "Many people didn’t report their symptoms.",
+      "example_de": "Viele Menschen meldeten ihre Symptome nicht."
+    },
+    {
+      "de": "Weg",
+      "en": "path",
+      "example": "There’s a long path, a lake and lots of trees.",
+      "example_de": "Es gibt einen langen Weg, einen See und viele Bäume."
+    },
+    {
+      "de": "spektakulär",
+      "en": "spectacular",
+      "example": "What I loved most was the spectacular light show.",
+      "example_de": "Am besten hat mir die spektakuläre Lichtshow gefallen."
+    },
+    {
+      "de": "Sehenswürdigkeit",
+      "en": "tourist attraction",
+      "example": "Madame Tussauds has been a popular tourist attraction for many years.",
+      "example_de": "Madame Tussauds ist seit vielen Jahren eine beliebte Sehenswürdigkeit."
+    },
+    {
+      "de": "erleben, erfahren",
+      "en": "to experience",
+      "example": "You can experience one of the many interactive attractions.",
+      "example_de": "Du kannst eine der vielen interaktiven Attraktionen erleben."
+    },
+    {
+      "de": "Verkehr",
+      "en": "traffic",
+      "example": "There’s a lot of traffic on the street. It’s very noisy.",
+      "example_de": "Auf der Straße ist viel Verkehr. Es ist sehr laut."
+    },
+    {
+      "de": "multikulturell",
+      "en": "multicultural",
+      "example": "London is very multicultural.",
+      "example_de": "London ist sehr multikulturell."
+    },
+    {
+      "de": "Vertrag",
+      "en": "contract",
+      "example": "We signed a contract.",
+      "example_de": "Wir haben einen Vertrag unterschrieben."
+    },
+    {
+      "de": "führen",
+      "en": "to lead",
+      "example": "I should be helping Dad to lead a healthier lifestyle.",
+      "example_de": "Ich sollte Papa helfen, ein gesünderes Leben zu führen."
+    },
+    {
+      "de": "Zucker",
+      "en": "sugar",
+      "example": "I want to eat less sugar.",
+      "example_de": "Ich will weniger Zucker essen."
+    },
+    {
+      "de": "(Geld) verdienen",
+      "en": "to earn (money)",
+      "example": "My other job earns me £10 a week.",
+      "example_de": "Mit meinem anderen Job verdiene ich 10 Pfund pro Woche."
+    },
+    {
+      "de": "ansparen",
+      "en": "to save up for",
+      "example": "I need to save up money for our new project.",
+      "example_de": "Ich muss Geld für unser neues Projekt ansparen."
+    },
+    {
+      "de": "unterschreiben",
+      "en": "to sign",
+      "example": "He agreed and signed the contract.",
+      "example_de": "Er stimmte zu und unterschrieb den Vertrag."
+    },
+    {
+      "de": "Turm",
+      "en": "tower",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Bezirk, Stadtviertel",
+      "en": "district",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Park",
+      "en": "park",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Geschäft",
+      "en": "shop",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Platz",
+      "en": "square",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Fluss",
+      "en": "river",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Gebäude",
+      "en": "building",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Kunstgalerie",
+      "en": "art gallery",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Einkaufszentrum",
+      "en": "shopping centre",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Straße",
+      "en": "street",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Brücke",
+      "en": "bridge",
+      "example": "",
+      "example_de": ""
+    }
+  ]
+}

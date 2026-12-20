@@ -1,0 +1,281 @@
+{
+  "name": "More! 3 - UNIT 4",
+  "words": [
+    {
+      "de": "(Bären-)Junges",
+      "en": "cub",
+      "example": "A baby bear is called a ‘cub’.",
+      "example_de": "Ein Bärenbaby nennt man „cub“."
+    },
+    {
+      "de": "Viel Glück!",
+      "en": "Good luck!",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Eisbär",
+      "en": "polar bear",
+      "example": "There are 3,000 polar bears on the Svalbard Islands in Norway.",
+      "example_de": "Auf den Svalbard-Inseln in Norwegen gibt es 3.000 Eisbären."
+    },
+    {
+      "de": "bezaubernd, liebenswert",
+      "en": "adorable",
+      "example": "The baby seal’s parents are not as adorable.",
+      "example_de": "Die Eltern des Robbenbabys sind nicht so bezaubernd."
+    },
+    {
+      "de": "Biss",
+      "en": "bite",
+      "example": "A bite from a slow loris can be deadly.",
+      "example_de": "Ein Biss von einem Plumplori kann tödlich sein."
+    },
+    {
+      "de": "verursachen",
+      "en": "to cause",
+      "example": "One bite can cause a lot of pain and could even kill you.",
+      "example_de": "Ein Biss kann große Schmerzen verursachen und könnte dich sogar töten."
+    },
+    {
+      "de": "Gift",
+      "en": "poison",
+      "example": "The slow loris produces a poison to protect its young.",
+      "example_de": "Der Plumplori erzeugt ein Gift, um seine Jungen zu schützen."
+    },
+    {
+      "de": "Tollwut",
+      "en": "rabies",
+      "example": "Chipmunks can spread diseases like rabies.",
+      "example_de": "Streifenhörnchen können Krankheiten wie Tollwut verbreiten."
+    },
+    {
+      "de": "Robbe",
+      "en": "seal",
+      "example": "Everyone loves a baby leopard seal.",
+      "example_de": "Jeder liebt ein Seeleopardenbaby."
+    },
+    {
+      "de": "Schwan",
+      "en": "swan",
+      "example": "Swans are commonly found on lakes and rivers.",
+      "example_de": "Schwäne findet man häufig auf Seen und Flüssen."
+    },
+    {
+      "de": "(ab-)beißen",
+      "en": "to bite (off)",
+      "example": "His lizard tried to bite my finger off.",
+      "example_de": "Seine Eidechse versuchte, mir den Finger abzubeißen."
+    },
+    {
+      "de": "Eidechse",
+      "en": "lizard",
+      "example": "Dave’s got a new lizard as a pet.",
+      "example_de": "Dave hat eine neue Eidechse als Haustier."
+    },
+    {
+      "de": "verjagen",
+      "en": "to chase away",
+      "example": "He managed to chase the big fish away.",
+      "example_de": "Er schaffte es, den großen Fisch zu verjagen."
+    },
+    {
+      "de": "sich beschweren",
+      "en": "to complain",
+      "example": "She smiles a lot and never complains.",
+      "example_de": "Sie lächelt viel und beschwert sich nie."
+    },
+    {
+      "de": "Verletzung",
+      "en": "injury",
+      "example": "Charlie saw that his daughter had terrible injuries.",
+      "example_de": "Charlie sah, dass seine Tochter schreckliche Verletzungen hatte."
+    },
+    {
+      "de": "aufheben",
+      "en": "to lift",
+      "example": "He dived into the water, and tried to lift the girl out.",
+      "example_de": "Er tauchte ins Wasser und versuchte, das Mädchen herauszuheben."
+    },
+    {
+      "de": "hinunterziehen",
+      "en": "to pull down",
+      "example": "There was a big bull shark, and it was pulling Paige down into the water.",
+      "example_de": "Da war ein großer Bullenhai, und er zog Paige ins Wasser hinunter."
+    },
+    {
+      "de": "akzeptieren",
+      "en": "to accept",
+      "example": "Paige tries to accept her situation.",
+      "example_de": "Paige versucht, ihre Situation zu akzeptieren."
+    },
+    {
+      "de": "sofort",
+      "en": "immediately",
+      "example": "Why didn’t they go back to the café immediately?",
+      "example_de": "Warum sind sie nicht sofort ins Café zurückgegangen?"
+    },
+    {
+      "de": "(jdm.) von etw. abraten, (jdn.) vor etw. warnen",
+      "en": "to advise (sb.) against sth.",
+      "example": "I would advise against surfing or swimming out too far.",
+      "example_de": "Ich würde davon abraten, zu surfen oder zu weit hinauszuschwimmen."
+    },
+    {
+      "de": "bluten",
+      "en": "to bleed",
+      "example": "The great white shark lets people bleed to death.",
+      "example_de": "Der Weiße Hai lässt Menschen verbluten."
+    },
+    {
+      "de": "Tod",
+      "en": "death",
+      "example": "Great white sharks watch their victims bleed to death.",
+      "example_de": "Weiße Haie sehen zu, wie ihre Opfer verbluten."
+    },
+    {
+      "de": "verteidigen",
+      "en": "to defend",
+      "example": "Sharks attack to defend their territory.",
+      "example_de": "Haie greifen an, um ihr Revier zu verteidigen."
+    },
+    {
+      "de": "etw. mit etw. verwechseln",
+      "en": "to mistake sth. for sth.",
+      "example": "They attack humans because they mistake them for seals or sea lions.",
+      "example_de": "Sie greifen Menschen an, weil sie sie mit Robben oder Seelöwen verwechseln."
+    },
+    {
+      "de": "durchschnittlich, im Durchschnitt",
+      "en": "on average",
+      "example": "They only kill one person every eight years on average.",
+      "example_de": "Sie töten im Durchschnitt nur einen Menschen alle acht Jahre."
+    },
+    {
+      "de": "Sporttaucher/Sporttaucherin",
+      "en": "scuba diver",
+      "example": "Swimmers are in more danger than a scuba diver.",
+      "example_de": "Schwimmer sind in größerer Gefahr als ein Sporttaucher."
+    },
+    {
+      "de": "Form",
+      "en": "shape",
+      "example": "From below, the shape of a swimmer can look like a seal to a shark.",
+      "example_de": "Von unten kann die Form eines Schwimmers für einen Hai wie eine Robbe aussehen."
+    },
+    {
+      "de": "vermuten, annehmen",
+      "en": "to suppose",
+      "example": "I suppose so.",
+      "example_de": "Ich nehme es an."
+    },
+    {
+      "de": "aufpassen, sich hüten",
+      "en": "to take care",
+      "example": "People should take care when they go swimming.",
+      "example_de": "Die Leute sollten aufpassen, wenn sie schwimmen gehen."
+    },
+    {
+      "de": "Opfer",
+      "en": "victim",
+      "example": "Sharks watch their victims bleed before returning to eat.",
+      "example_de": "Haie sehen ihren Opfern beim Bluten zu, bevor sie zum Fressen zurückkehren."
+    },
+    {
+      "de": "kommunizieren",
+      "en": "to communicate",
+      "example": "Soon they find out that Troodons can communicate.",
+      "example_de": "Bald finden sie heraus, dass Troodons kommunizieren können."
+    },
+    {
+      "de": "Publikum",
+      "en": "audience",
+      "example": "There are different ways to reach an audience.",
+      "example_de": "Es gibt verschiedene Wege, ein Publikum zu erreichen."
+    },
+    {
+      "de": "Umwelt",
+      "en": "environment",
+      "example": "Foxes are a part of our environment.",
+      "example_de": "Füchse sind ein Teil unserer Umwelt."
+    },
+    {
+      "de": "Finger weg!",
+      "en": "Hands off!",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "informieren",
+      "en": "to inform",
+      "example": "You need to inform the public about changes to the voting system.",
+      "example_de": "Man muss die Öffentlichkeit über Änderungen am Wahlsystem informieren."
+    },
+    {
+      "de": "jdn. einsperren",
+      "en": "to lock sb. up",
+      "example": "You should lock up the chickens at night.",
+      "example_de": "Du solltest die Hühner in der Nacht einsperren."
+    },
+    {
+      "de": "Politiker/Politikerin",
+      "en": "politician",
+      "example": "They’re asking for the local politicians to get the foxes off our streets.",
+      "example_de": "Sie verlangen, dass die örtlichen Politiker die Füchse von unseren Straßen holen."
+    },
+    {
+      "de": "giftig",
+      "en": "poisonous",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "tödlich",
+      "en": "deadly",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "gefährlich",
+      "en": "dangerous",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "aggressiv",
+      "en": "aggressive",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "elegant",
+      "en": "elegant",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "atemberaubend, umwerfend",
+      "en": "stunning",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "niedlich, süß",
+      "en": "cute",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "pelzig, flauschig",
+      "en": "furry",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "kuschelig, knuddelig",
+      "en": "cuddly",
+      "example": "",
+      "example_de": ""
+    }
+  ]
+}

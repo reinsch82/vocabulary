@@ -41,6 +41,20 @@ const units = [
   'more2-unit13',
   'more2-unit14',
   'more2-unit15',
+  // MORE! 3 (unit 2 is not digitised yet)
+  'more3-unit01',
+  'more3-unit03',
+  'more3-unit04',
+  'more3-unit05',
+  'more3-unit06',
+  'more3-unit07',
+  'more3-unit08',
+  'more3-unit09',
+  'more3-unit10',
+  'more3-unit11',
+  'more3-unit12',
+  'more3-unit13',
+  'more3-unit14',
 ];
 
 const versions = [

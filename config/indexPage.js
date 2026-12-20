@@ -29,7 +29,7 @@ const parentsPage = (units, versions) => {
   const card = (file) => {
       const data = JSON.parse(fs.readFileSync(path.resolve('src', `${file}.json`), 'utf8'));
       // phrases ("Good idea.") are whole sentences; words from the word files have no example either
-      const phrases = data.words.filter((w) => /[.!?]$/.test(w.en)).length;
+      const phrases = data.words.filter((w) => /[.!?]$/.test(w.en) && !/\b(sth|sb)\.$/.test(w.en)).length;
       return `
       <article class="card">
         <h2>${escape(data.name)}</h2>
@@ -68,7 +68,7 @@ ${units.filter((file) => bookOf(file) === book).map(card).join('\n')}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MORE! Vocabulary – for parents</title>
-<meta name="description" content="English - German vocabulary from the books MORE! 1 and MORE! 2: printable worksheets and flashcard files for every unit.">
+<meta name="description" content="English - German vocabulary from the books MORE! 1, 2 and 3: printable worksheets and flashcard files for every unit.">
 <style>
 ${baseStyle}
   main { max-width: 1080px; margin: 0 auto; padding: 32px 16px 64px; }
@@ -105,8 +105,8 @@ ${baseStyle}
 <main>
   <header>
     <h1>For parents and teachers</h1>
-    <p>MORE! 1 and MORE! 2 vocabulary, English – German, by unit: printable worksheets and files for flashcard apps.</p>
-    <p class="book">Books: MORE! Workbook 1 (ISBN 978-3-7114-0001-7) and MORE! Workbook 2 · Helbling Verlagsgesellschaft mbH</p>
+    <p>MORE! 1, 2 and 3 vocabulary, English – German, by unit: printable worksheets and files for flashcard apps.</p>
+    <p class="book">Books: MORE! Workbook 1 (ISBN 978-3-7114-0001-7), MORE! Workbook 2 and MORE! Workbook 3 · Helbling Verlagsgesellschaft mbH</p>
     <div class="hero-cta">
       <a class="btn" href="trainer.html">Open the vocabulary trainer</a>
       <a class="btn secondary" href="vocabulary.html">Word list (all units)</a>

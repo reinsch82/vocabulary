@@ -1,0 +1,329 @@
+{
+  "name": "More! 3 - UNIT 3",
+  "words": [
+    {
+      "de": "werden",
+      "en": "to become",
+      "example": "His feet hurt so badly that walking became difficult.",
+      "example_de": "Seine Füße taten so weh, dass das Gehen schwierig wurde."
+    },
+    {
+      "de": "neugierig",
+      "en": "curious",
+      "example": "Reading about all these places makes me curious.",
+      "example_de": "Über all diese Orte zu lesen macht mich neugierig."
+    },
+    {
+      "de": "Entscheidung",
+      "en": "decision",
+      "example": "Starting to travel was the best decision in his life.",
+      "example_de": "Mit dem Reisen anzufangen war die beste Entscheidung seines Lebens."
+    },
+    {
+      "de": "Erfahrung",
+      "en": "experience",
+      "example": "And in China he had a very painful experience.",
+      "example_de": "Und in China machte er eine sehr schmerzhafte Erfahrung."
+    },
+    {
+      "de": "erkunden, erforschen",
+      "en": "to explore",
+      "example": "He started to explore the streets of London.",
+      "example_de": "Er begann, die Straßen von London zu erkunden."
+    },
+    {
+      "de": "Reise",
+      "en": "journey",
+      "example": "His first journey took him to France.",
+      "example_de": "Seine erste Reise führte ihn nach Frankreich."
+    },
+    {
+      "de": "zu Fuß",
+      "en": "on foot",
+      "example": "He crossed Zanzibar and Tasmania on foot.",
+      "example_de": "Er durchquerte Sansibar und Tasmanien zu Fuß."
+    },
+    {
+      "de": "schmerzhaft",
+      "en": "painful",
+      "example": "Getting attacked by wasps can be very painful.",
+      "example_de": "Von Wespen angegriffen zu werden kann sehr schmerzhaft sein."
+    },
+    {
+      "de": "(er-)reichen",
+      "en": "to reach",
+      "example": "He became the first blind person to reach the top of Mount Vesuvius.",
+      "example_de": "Er wurde der erste blinde Mensch, der den Gipfel des Vesuvs erreichte."
+    },
+    {
+      "de": "segeln",
+      "en": "to sail",
+      "example": "He got on board of a ship to sail across the Atlantic.",
+      "example_de": "Er ging an Bord eines Schiffes, um über den Atlantik zu segeln."
+    },
+    {
+      "de": "Reisender/Reisende",
+      "en": "traveller",
+      "example": "James Holman was a record traveller.",
+      "example_de": "James Holman war ein Rekordreisender."
+    },
+    {
+      "de": "einsam",
+      "en": "lonely",
+      "example": "Holman found his first journey to France lonely.",
+      "example_de": "Holman fand seine erste Reise nach Frankreich einsam."
+    },
+    {
+      "de": "kritisieren",
+      "en": "to criticise",
+      "example": "She criticised the Europeans.",
+      "example_de": "Sie kritisierte die Europäer."
+    },
+    {
+      "de": "Entdecker/Entdeckerin",
+      "en": "explorer",
+      "example": "She was a great female explorer in the 19th century.",
+      "example_de": "Sie war eine große Entdeckerin im 19. Jahrhundert."
+    },
+    {
+      "de": "obwohl",
+      "en": "even though",
+      "example": "Even though my bike is old, I still like it.",
+      "example_de": "Obwohl mein Fahrrad alt ist, mag ich es noch immer."
+    },
+    {
+      "de": "Hütte",
+      "en": "hut",
+      "example": "She lived with the people in their huts.",
+      "example_de": "Sie lebte mit den Menschen in ihren Hütten."
+    },
+    {
+      "de": "sich herausstellen",
+      "en": "to turn out",
+      "example": "The Fang turned out to be quite friendly.",
+      "example_de": "Es stellte sich heraus, dass die Fang ziemlich freundlich waren."
+    },
+    {
+      "de": "Wildnis",
+      "en": "wilderness",
+      "example": "In the wilderness she looked like a lady.",
+      "example_de": "In der Wildnis sah sie wie eine Dame aus."
+    },
+    {
+      "de": "verhalten",
+      "en": "to behave",
+      "example": "You should behave well in other countries.",
+      "example_de": "In anderen Ländern solltest du dich gut verhalten."
+    },
+    {
+      "de": "alles in allem",
+      "en": "all in all",
+      "example": "All in all, we had a great time.",
+      "example_de": "Alles in allem hatten wir eine tolle Zeit."
+    },
+    {
+      "de": "wach",
+      "en": "awake",
+      "example": "By the time we got back, we felt really awake.",
+      "example_de": "Als wir zurückkamen, fühlten wir uns richtig wach."
+    },
+    {
+      "de": "ziemlich",
+      "en": "pretty",
+      "example": "The lake was pretty cold.",
+      "example_de": "Der See war ziemlich kalt."
+    },
+    {
+      "de": "leider",
+      "en": "unfortunately",
+      "example": "Unfortunately, all good things come to an end.",
+      "example_de": "Leider gehen alle guten Dinge zu Ende."
+    },
+    {
+      "de": "Abflug; Abfahrt",
+      "en": "departure",
+      "example": "The check-in is two hours before departure.",
+      "example_de": "Der Check-in ist zwei Stunden vor dem Abflug."
+    },
+    {
+      "de": "Flug",
+      "en": "flight",
+      "example": "There’s another flight to London at 3 p.m.",
+      "example_de": "Um 15 Uhr gibt es einen weiteren Flug nach London."
+    },
+    {
+      "de": "eine Reservierung vornehmen",
+      "en": "to make a reservation",
+      "example": "I want to make a reservation for dinner tonight.",
+      "example_de": "Ich möchte eine Reservierung für das Abendessen heute vornehmen."
+    },
+    {
+      "de": "beachten, feststellen",
+      "en": "to note",
+      "example": "Please note that you have to check in early.",
+      "example_de": "Bitte beachte, dass du früh einchecken musst."
+    },
+    {
+      "de": "etw. beheben, reparieren",
+      "en": "to fix sth.",
+      "example": "It took him exactly one minute to fix the problem.",
+      "example_de": "Er brauchte genau eine Minute, um das Problem zu beheben."
+    },
+    {
+      "de": "durstig",
+      "en": "thirsty",
+      "example": "I felt really thirsty so I asked for a glass of water.",
+      "example_de": "Ich war richtig durstig, also bat ich um ein Glas Wasser."
+    },
+    {
+      "de": "unmöglich",
+      "en": "impossible",
+      "example": "It was impossible to get some sleep.",
+      "example_de": "Es war unmöglich, etwas Schlaf zu bekommen."
+    },
+    {
+      "de": "vor Kurzem, letztens",
+      "en": "recently",
+      "example": "Your family went for a short holiday recently.",
+      "example_de": "Deine Familie hat vor Kurzem einen Kurzurlaub gemacht."
+    },
+    {
+      "de": "sich verirren",
+      "en": "to get lost",
+      "example": "We got lost on the way.",
+      "example_de": "Wir haben uns unterwegs verirrt."
+    },
+    {
+      "de": "jdn./etw. näher kennenlernen",
+      "en": "to get to know sb./sth.",
+      "example": "I want to get to know the countryside.",
+      "example_de": "Ich möchte die Landschaft näher kennenlernen."
+    },
+    {
+      "de": "versprechen",
+      "en": "to promise",
+      "example": "I’ll call you tomorrow, I promise.",
+      "example_de": "Ich rufe dich morgen an, ich verspreche es."
+    },
+    {
+      "de": "empfehlen",
+      "en": "to recommend",
+      "example": "I can recommend some very interesting books.",
+      "example_de": "Ich kann einige sehr interessante Bücher empfehlen."
+    },
+    {
+      "de": "(zum Flughafen) kommen",
+      "en": "to get to (the airport)",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "abheben, starten",
+      "en": "to take off",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "(in ein Flugzeug) einsteigen",
+      "en": "to get on (a plane)",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "(zurück-)fliegen",
+      "en": "to fly (back)",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "(aus dem Flugzeug) aussteigen",
+      "en": "to get off (the plane)",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "an Höhenkrankheit leiden",
+      "en": "to suffer from altitude sickness",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "landen",
+      "en": "to land",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "es dauert (eine Stunde)",
+      "en": "it takes (an hour)",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "(in ein Auto) einsteigen",
+      "en": "to get into (a car)",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "(ein Auto) mieten",
+      "en": "to rent (a car)",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "(aus dem Auto) aussteigen",
+      "en": "to get out of (the car)",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "(nach Hause) fahren",
+      "en": "to drive (home)",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "(zur Arbeit) aufbrechen",
+      "en": "to set off (for work)",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "an (einem Blog) arbeiten",
+      "en": "to work on (a blog)",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "(der Natur) nahekommen",
+      "en": "to get close to (nature)",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "in einem Zelt schlafen",
+      "en": "to sleep in a tent",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "(der Mittagshitze) entkommen",
+      "en": "to escape (the midday heat)",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "(einen Fluss) überqueren",
+      "en": "to cross (a river)",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "sich mit (Leuten) treffen",
+      "en": "to meet up with (people)",
+      "example": "",
+      "example_de": ""
+    }
+  ]
+}

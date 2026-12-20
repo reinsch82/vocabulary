@@ -1,0 +1,305 @@
+{
+  "name": "More! 3 - UNIT 12",
+  "words": [
+    {
+      "de": "Forschung, Recherche",
+      "en": "research",
+      "example": "A lot of money is spent on the research of avalanches.",
+      "example_de": "Für die Erforschung von Lawinen wird viel Geld ausgegeben."
+    },
+    {
+      "de": "gefangen sein, festsitzen",
+      "en": "to be trapped",
+      "example": "If you are trapped in an avalanche, no one can hear you.",
+      "example_de": "Wenn du in einer Lawine gefangen bist, kann dich niemand hören."
+    },
+    {
+      "de": "Druck",
+      "en": "pressure",
+      "example": "The gas inside a volcano creates a lot of pressure.",
+      "example_de": "Das Gas im Inneren eines Vulkans erzeugt viel Druck."
+    },
+    {
+      "de": "Oberfläche",
+      "en": "surface",
+      "example": "There’s a pool of magma under the surface of the Earth.",
+      "example_de": "Unter der Erdoberfläche gibt es ein Magmabecken."
+    },
+    {
+      "de": "unter Wasser",
+      "en": "undersea",
+      "example": "There are also undersea volcanoes that can erupt.",
+      "example_de": "Es gibt auch Vulkane unter Wasser, die ausbrechen können."
+    },
+    {
+      "de": "Grenze",
+      "en": "border",
+      "example": "There were fights at the Mexican border with North America.",
+      "example_de": "An der mexikanischen Grenze zu Nordamerika gab es Kämpfe."
+    },
+    {
+      "de": "Schaden",
+      "en": "damage",
+      "example": "The damage caused by the earthquake was bad.",
+      "example_de": "Der Schaden, den das Erdbeben verursachte, war schlimm."
+    },
+    {
+      "de": "evakuieren",
+      "en": "to evacuate",
+      "example": "Hundreds of people were evacuated by air.",
+      "example_de": "Hunderte Menschen wurden auf dem Luftweg evakuiert."
+    },
+    {
+      "de": "messen",
+      "en": "to measure",
+      "example": "The earthquake measured 7.0 on the Richter scale.",
+      "example_de": "Das Erdbeben erreichte 7,0 auf der Richterskala."
+    },
+    {
+      "de": "Region, Gebiet",
+      "en": "region",
+      "example": "The region was hit by long periods without rain.",
+      "example_de": "Die Region wurde von langen Zeiträumen ohne Regen getroffen."
+    },
+    {
+      "de": "gewalttätig",
+      "en": "violent",
+      "example": "Droughts have led to violent conflicts between the regions.",
+      "example_de": "Dürren haben zu gewalttätigen Konflikten zwischen den Regionen geführt."
+    },
+    {
+      "de": "fernbleiben von",
+      "en": "to keep away from",
+      "example": "Keep away from heavy furniture that might fall over.",
+      "example_de": "Bleib von schweren Möbeln fern, die umfallen könnten."
+    },
+    {
+      "de": "hinunterfallen",
+      "en": "to fall down",
+      "example": "A few trees fell down because of the earthquake.",
+      "example_de": "Wegen des Erdbebens fielen ein paar Bäume um."
+    },
+    {
+      "de": "realisieren, erkennen",
+      "en": "to realise",
+      "example": "I realised it was serious when I saw people running away.",
+      "example_de": "Ich erkannte, dass es ernst war, als ich Leute weglaufen sah."
+    },
+    {
+      "de": "Überleben",
+      "en": "survival",
+      "example": "We are looking for people with amazing survival stories.",
+      "example_de": "Wir suchen Menschen mit erstaunlichen Überlebensgeschichten."
+    },
+    {
+      "de": "unter",
+      "en": "underneath",
+      "example": "I just got underneath the kitchen table.",
+      "example_de": "Ich bin einfach unter den Küchentisch gekrochen."
+    },
+    {
+      "de": "Asche",
+      "en": "ash",
+      "example": "He used ash from the fire to draw a face on the ball.",
+      "example_de": "Er verwendete Asche vom Feuer, um ein Gesicht auf den Ball zu zeichnen."
+    },
+    {
+      "de": "Schiffbrüchiger/Schiffbrüchige",
+      "en": "castaway",
+      "example": "How would you spend your time if you were a castaway?",
+      "example_de": "Wie würdest du deine Zeit verbringen, wenn du ein Schiffbrüchiger wärst?"
+    },
+    {
+      "de": "zustellen, liefern",
+      "en": "to deliver",
+      "example": "He still hoped to deliver the parcels unopened one day.",
+      "example_de": "Er hoffte noch immer, die Pakete eines Tages ungeöffnet zuzustellen."
+    },
+    {
+      "de": "Zustelldienst",
+      "en": "delivery company",
+      "example": "Chuck worked for a worldwide delivery company.",
+      "example_de": "Chuck arbeitete für einen weltweiten Zustelldienst."
+    },
+    {
+      "de": "Flamme",
+      "en": "flame",
+      "example": "He was trying to make fire and finally he saw a flame.",
+      "example_de": "Er versuchte, Feuer zu machen, und schließlich sah er eine Flamme."
+    },
+    {
+      "de": "sich an etw. gewöhnen",
+      "en": "to get used to",
+      "example": "As the years went by, Chuck got used to the island.",
+      "example_de": "Im Lauf der Jahre gewöhnte sich Chuck an die Insel."
+    },
+    {
+      "de": "Heimatstadt",
+      "en": "hometown",
+      "example": "Chuck knew the island as well as his hometown.",
+      "example_de": "Chuck kannte die Insel so gut wie seine Heimatstadt."
+    },
+    {
+      "de": "Freude",
+      "en": "joy",
+      "example": "He laughed with joy.",
+      "example_de": "Er lachte vor Freude."
+    },
+    {
+      "de": "Paket",
+      "en": "parcel",
+      "example": "He put the unopened parcel next to him.",
+      "example_de": "Er legte das ungeöffnete Paket neben sich."
+    },
+    {
+      "de": "Floß",
+      "en": "raft",
+      "example": "Chuck built a raft to escape the island.",
+      "example_de": "Chuck baute ein Floß, um von der Insel zu entkommen."
+    },
+    {
+      "de": "Unterschlupf, Unterkunft",
+      "en": "shelter",
+      "example": "He built himself a shelter from the rain.",
+      "example_de": "Er baute sich einen Unterschlupf gegen den Regen."
+    },
+    {
+      "de": "verwandeln, zu etw. werden",
+      "en": "to turn into",
+      "example": "The rainfall quickly turned into heavy snowfall.",
+      "example_de": "Der Regen wurde schnell zu starkem Schneefall."
+    },
+    {
+      "de": "Wunder",
+      "en": "miracle",
+      "example": "It’s a miracle that we survived the earthquake.",
+      "example_de": "Es ist ein Wunder, dass wir das Erdbeben überlebt haben."
+    },
+    {
+      "de": "einsame Insel",
+      "en": "desert island",
+      "example": "What would you take on a desert island?",
+      "example_de": "Was würdest du auf eine einsame Insel mitnehmen?"
+    },
+    {
+      "de": "Freude, Vergnügen",
+      "en": "pleasure (no pl)",
+      "example": "It’s a pleasure to be here.",
+      "example_de": "Es ist ein Vergnügen, hier zu sein."
+    },
+    {
+      "de": "im Falle von",
+      "en": "in case of",
+      "example": "In case of fire go outside!",
+      "example_de": "Geh im Falle eines Feuers nach draußen!"
+    },
+    {
+      "de": "Feuerzeug",
+      "en": "lighter",
+      "example": "Don’t play with lighters.",
+      "example_de": "Spiel nicht mit Feuerzeugen."
+    },
+    {
+      "de": "zusammenbrechen",
+      "en": "to collapse",
+      "example": "The house could collapse during an earthquake.",
+      "example_de": "Das Haus könnte bei einem Erdbeben zusammenbrechen."
+    },
+    {
+      "de": "Dürre",
+      "en": "drought",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Erdbeben",
+      "en": "earthquake",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Hurrikan",
+      "en": "hurricane",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Vulkanausbruch",
+      "en": "volcanic eruption",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Schlammlawine",
+      "en": "mudslide",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Lawine",
+      "en": "avalanche",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Waldbrand",
+      "en": "forest fire",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Tsunami",
+      "en": "tsunami",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Überschwemmung, Flut",
+      "en": "flood",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Feueralarmübung, Brandschutzübung",
+      "en": "fire drill",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Fluchtweg",
+      "en": "escape route",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Rauchmelder",
+      "en": "smoke detector",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Treffpunkt, Sammelplatz",
+      "en": "meeting place",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Türen überprüfen",
+      "en": "to check doors",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "tief am Boden kriechen",
+      "en": "to crawl low",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "stehen bleiben, hinlegen und rollen",
+      "en": "to stop, drop & roll",
+      "example": "",
+      "example_de": ""
+    }
+  ]
+}

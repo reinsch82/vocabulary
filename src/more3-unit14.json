@@ -1,0 +1,227 @@
+{
+  "name": "More! 3 - UNIT 14",
+  "words": [
+    {
+      "de": "Insekt",
+      "en": "bug",
+      "example": "We built a hotel for all kinds of bugs.",
+      "example_de": "Wir haben ein Hotel für alle Arten von Insekten gebaut."
+    },
+    {
+      "de": "bevorzugen",
+      "en": "to prefer",
+      "example": "I like bananas, but I prefer apples.",
+      "example_de": "Ich mag Bananen, aber ich bevorzuge Äpfel."
+    },
+    {
+      "de": "Amtssprache",
+      "en": "official language",
+      "example": "The official language in Botswana is English.",
+      "example_de": "Die Amtssprache in Botswana ist Englisch."
+    },
+    {
+      "de": "Balkon",
+      "en": "balcony",
+      "example": "I saw a man on the balcony next to our room.",
+      "example_de": "Ich sah einen Mann auf dem Balkon neben unserem Zimmer."
+    },
+    {
+      "de": "Verbrechen",
+      "en": "crime",
+      "example": "Killing leopards is a crime.",
+      "example_de": "Leoparden zu töten ist ein Verbrechen."
+    },
+    {
+      "de": "graben",
+      "en": "to dig",
+      "example": "I’m going to dig for diamonds tomorrow.",
+      "example_de": "Ich werde morgen nach Diamanten graben."
+    },
+    {
+      "de": "schockiert",
+      "en": "shocked",
+      "example": "I was really shocked when I saw the car crash.",
+      "example_de": "Ich war wirklich schockiert, als ich den Autounfall sah."
+    },
+    {
+      "de": "Wildtier",
+      "en": "wild animal",
+      "example": "There are lots of wild animals in Botswana.",
+      "example_de": "In Botswana gibt es viele Wildtiere."
+    },
+    {
+      "de": "Sumpfgebiet",
+      "en": "wetland",
+      "example": "The Okavango is a large wetland.",
+      "example_de": "Der Okavango ist ein großes Sumpfgebiet."
+    },
+    {
+      "de": "andernfalls, sonst",
+      "en": "otherwise",
+      "example": "We need to protect the leopards. Otherwise they’ll die out.",
+      "example_de": "Wir müssen die Leoparden schützen. Sonst sterben sie aus."
+    },
+    {
+      "de": "ausgestopft",
+      "en": "stuffed",
+      "example": "Stuffed baby crocodiles are an illegal wildlife souvenir.",
+      "example_de": "Ausgestopfte Babykrokodile sind ein illegales Tiersouvenir."
+    },
+    {
+      "de": "wilde Tierwelt",
+      "en": "wildlife",
+      "example": "Tourists take about 50,000 illegal wildlife souvenirs back to Britain!",
+      "example_de": "Touristen bringen etwa 50.000 illegale Tiersouvenirs nach Großbritannien mit!"
+    },
+    {
+      "de": "sofort",
+      "en": "at once",
+      "example": "If you see him, tell me at once!",
+      "example_de": "Wenn du ihn siehst, sag es mir sofort!"
+    },
+    {
+      "de": "Ast",
+      "en": "branch",
+      "example": "Leopards like to climb trees and sleep on the branches.",
+      "example_de": "Leoparden klettern gern auf Bäume und schlafen auf den Ästen."
+    },
+    {
+      "de": "übrigens",
+      "en": "by the way",
+      "example": "Oh, by the way, I was really glad to see you again.",
+      "example_de": "Oh, übrigens, ich habe mich sehr gefreut, dich wiederzusehen."
+    },
+    {
+      "de": "unhöflich",
+      "en": "impolite",
+      "example": "I didn’t say anything because I didn’t want to be impolite.",
+      "example_de": "Ich habe nichts gesagt, weil ich nicht unhöflich sein wollte."
+    },
+    {
+      "de": "um eine Ecke, um eine Kurve",
+      "en": "round a bend",
+      "example": "We followed the car and drove round a bend.",
+      "example_de": "Wir folgten dem Auto und fuhren um eine Kurve."
+    },
+    {
+      "de": "Busch",
+      "en": "bush",
+      "example": "There’s a black car in the bushes over there.",
+      "example_de": "Dort drüben in den Büschen ist ein schwarzes Auto."
+    },
+    {
+      "de": "Schnitt(-wunde)",
+      "en": "cut",
+      "example": "The man had a cut on his head.",
+      "example_de": "Der Mann hatte eine Schnittwunde am Kopf."
+    },
+    {
+      "de": "wegfahren",
+      "en": "to drive off",
+      "example": "Suddenly, the black car drove off very fast.",
+      "example_de": "Plötzlich fuhr das schwarze Auto sehr schnell weg."
+    },
+    {
+      "de": "Motor",
+      "en": "engine",
+      "example": "He stopped the car and switched the engine off.",
+      "example_de": "Er hielt das Auto an und schaltete den Motor ab."
+    },
+    {
+      "de": "Vordersitz",
+      "en": "front seat",
+      "example": "I was sitting in the front seat of the big Land Rover.",
+      "example_de": "Ich saß auf dem Vordersitz des großen Land Rovers."
+    },
+    {
+      "de": "Parkwächter/Parkwächterin",
+      "en": "park ranger",
+      "example": "Alex took out his walkie-talkie and called the park rangers.",
+      "example_de": "Alex nahm sein Funkgerät heraus und rief die Parkwächter."
+    },
+    {
+      "de": "Sonnenbrand",
+      "en": "sunburn",
+      "example": "Hippos stay under water because they’re afraid of getting a sunburn.",
+      "example_de": "Nilpferde bleiben unter Wasser, weil sie Angst vor einem Sonnenbrand haben."
+    },
+    {
+      "de": "(sich) überschlagen",
+      "en": "to turn over",
+      "example": "The Land Rover turned over and landed on its roof.",
+      "example_de": "Der Land Rover überschlug sich und landete auf dem Dach."
+    },
+    {
+      "de": "flüstern",
+      "en": "to whisper",
+      "example": "He whispered the secret in my ear.",
+      "example_de": "Er flüsterte mir das Geheimnis ins Ohr."
+    },
+    {
+      "de": "Unfall, Zusammenstoß",
+      "en": "crash",
+      "example": "There was a car crash on May Street.",
+      "example_de": "In der May Street gab es einen Autounfall."
+    },
+    {
+      "de": "eine Reise planen",
+      "en": "to plan a trip",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "einen Urlaub buchen",
+      "en": "to book a holiday",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "ein Hotel reservieren",
+      "en": "to make a hotel reservation",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "ein Auto mieten",
+      "en": "to hire a car",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "die Gegend online erkunden",
+      "en": "to check the area out online",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "herausfinden, was man dort machen kann",
+      "en": "to find out what to do there",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "eine Karte der Gegend ansehen",
+      "en": "to look at a map of the area",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Informationen über die besten Strände finden",
+      "en": "to find information about the best beaches",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "sich über gute Restaurants informieren",
+      "en": "to find out about good restaurants",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "ein Wörterbuch kaufen",
+      "en": "to buy a dictionary",
+      "example": "",
+      "example_de": ""
+    }
+  ]
+}

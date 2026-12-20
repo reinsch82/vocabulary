@@ -1,0 +1,227 @@
+{
+  "name": "More! 3 - UNIT 11",
+  "words": [
+    {
+      "de": "fabelhaft",
+      "en": "fabulous",
+      "example": "Don’t forget our fabulous national parks.",
+      "example_de": "Vergiss unsere fabelhaften Nationalparks nicht."
+    },
+    {
+      "de": "Höhe",
+      "en": "height",
+      "example": "The giant redwood trees can reach heights of more than 100 m.",
+      "example_de": "Die riesigen Mammutbäume können Höhen von mehr als 100 m erreichen."
+    },
+    {
+      "de": "Hauptstadt",
+      "en": "capital",
+      "example": "Which city is the state capital of California?",
+      "example_de": "Welche Stadt ist die Hauptstadt des Bundesstaates Kalifornien?"
+    },
+    {
+      "de": "unabhängig",
+      "en": "independent",
+      "example": "California was an independent country for one month in 1846.",
+      "example_de": "Kalifornien war 1846 einen Monat lang ein unabhängiges Land."
+    },
+    {
+      "de": "Neuerung, Innovation",
+      "en": "innovation",
+      "example": "California is famous for its innovations.",
+      "example_de": "Kalifornien ist für seine Innovationen berühmt."
+    },
+    {
+      "de": "Staat",
+      "en": "state",
+      "example": "There are about 40 million people living in the state of California.",
+      "example_de": "Im Staat Kalifornien leben etwa 40 Millionen Menschen."
+    },
+    {
+      "de": "pendeln",
+      "en": "to commute",
+      "example": "My mum commuted to the Valley every day.",
+      "example_de": "Meine Mama pendelte jeden Tag ins Valley."
+    },
+    {
+      "de": "Verbindung",
+      "en": "connection",
+      "example": "His internet connection was slow.",
+      "example_de": "Seine Internetverbindung war langsam."
+    },
+    {
+      "de": "Programmierer/Programmiererin",
+      "en": "programmer",
+      "example": "Your mum works as a programmer.",
+      "example_de": "Deine Mama arbeitet als Programmiererin."
+    },
+    {
+      "de": "steil",
+      "en": "steep",
+      "example": "A canyon is deep with steep sides of rock.",
+      "example_de": "Ein Canyon ist tief und hat steile Felswände."
+    },
+    {
+      "de": "aufbrechen; zerbrechen",
+      "en": "to crack",
+      "example": "My mouth was dry and my lips began to crack.",
+      "example_de": "Mein Mund war trocken und meine Lippen begannen aufzubrechen."
+    },
+    {
+      "de": "Allradantrieb",
+      "en": "four-wheel drive",
+      "example": "We need a jeep with four-wheel drive in the desert.",
+      "example_de": "In der Wüste brauchen wir einen Jeep mit Allradantrieb."
+    },
+    {
+      "de": "Goldgräber/Goldgräberin",
+      "en": "gold digger",
+      "example": "Gold diggers were the people trying to find gold.",
+      "example_de": "Goldgräber waren die Leute, die versuchten, Gold zu finden."
+    },
+    {
+      "de": "Goldrausch",
+      "en": "gold rush",
+      "example": "The California gold rush began in 1849.",
+      "example_de": "Der kalifornische Goldrausch begann 1849."
+    },
+    {
+      "de": "Lippe",
+      "en": "lip",
+      "example": "Her lips were shaking and she started to cry.",
+      "example_de": "Ihre Lippen zitterten und sie begann zu weinen."
+    },
+    {
+      "de": "Bergkette",
+      "en": "mountain range",
+      "example": "The valley is situated between two mountain ranges.",
+      "example_de": "Das Tal liegt zwischen zwei Bergketten."
+    },
+    {
+      "de": "Schatten",
+      "en": "shade (no pl)",
+      "example": "I stayed in the shade of a giant rock.",
+      "example_de": "Ich blieb im Schatten eines riesigen Felsens."
+    },
+    {
+      "de": "liegen, sich befinden",
+      "en": "to be situated",
+      "example": "Where is Death Valley situated?",
+      "example_de": "Wo liegt das Death Valley?"
+    },
+    {
+      "de": "Durst",
+      "en": "thirst",
+      "example": "A group of gold diggers got lost in the valley and died of thirst.",
+      "example_de": "Eine Gruppe von Goldgräbern verirrte sich im Tal und starb vor Durst."
+    },
+    {
+      "de": "Krimineller/Kriminelle",
+      "en": "criminal",
+      "example": "Alcatraz was home to some famous criminals.",
+      "example_de": "Alcatraz war das Zuhause einiger berühmter Krimineller."
+    },
+    {
+      "de": "Radfahrer/Radfahrerin",
+      "en": "cyclist",
+      "example": "On Sundays, the road is only open to cyclists and roller skaters.",
+      "example_de": "Sonntags ist die Straße nur für Radfahrer und Rollschuhfahrer geöffnet."
+    },
+    {
+      "de": "vertraut, bekannt",
+      "en": "familiar",
+      "example": "The Golden Gate Bridge is one of the most familiar sights of San Francisco.",
+      "example_de": "Die Golden Gate Bridge ist eine der bekanntesten Sehenswürdigkeiten von San Francisco."
+    },
+    {
+      "de": "Fähre",
+      "en": "ferry",
+      "example": "You can take a ferry to Alcatraz Island.",
+      "example_de": "Du kannst eine Fähre zur Insel Alcatraz nehmen."
+    },
+    {
+      "de": "geführt, geleitet",
+      "en": "guided",
+      "example": "These days you can go on a guided tour to Alcatraz Island.",
+      "example_de": "Heutzutage kann man eine geführte Tour zur Insel Alcatraz machen."
+    },
+    {
+      "de": "übernehmen",
+      "en": "to take over",
+      "example": "On Sundays, the cyclists and roller skaters take over the street.",
+      "example_de": "Sonntags übernehmen die Radfahrer und Rollschuhfahrer die Straße."
+    },
+    {
+      "de": "(den Zug) erwischen",
+      "en": "to catch (the train)",
+      "example": "They have to go to the platform to catch the train.",
+      "example_de": "Sie müssen zum Bahnsteig gehen, um den Zug zu erwischen."
+    },
+    {
+      "de": "Informationsbüro, Auskunftsbüro",
+      "en": "information office",
+      "example": "If you need help, you can ask someone in the information office.",
+      "example_de": "Wenn du Hilfe brauchst, kannst du jemanden im Informationsbüro fragen."
+    },
+    {
+      "de": "Zug, Eisenbahn",
+      "en": "railway",
+      "example": "The railway service to Manchester is leaving from platform 3.",
+      "example_de": "Der Zug nach Manchester fährt von Bahnsteig 3 ab."
+    },
+    {
+      "de": "total",
+      "en": "totally",
+      "example": "You are totally right about this.",
+      "example_de": "Damit hast du total recht."
+    },
+    {
+      "de": "Canyon, Schlucht",
+      "en": "canyon",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "unbefestigte Straße, Schotterstraße",
+      "en": "dirt road",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Bergrücken, Grat",
+      "en": "ridge",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Hauptquartier, Zentrale",
+      "en": "headquarters (pl)",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "etw. entdecken, erspähen",
+      "en": "to spot sth.",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "ein trockener Ort",
+      "en": "a dry place",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "keinen Empfang haben",
+      "en": "to have no signal",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Rucksack",
+      "en": "backpack",
+      "example": "",
+      "example_de": ""
+    }
+  ]
+}
