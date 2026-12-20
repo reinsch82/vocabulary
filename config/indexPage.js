@@ -26,8 +26,7 @@ const parentsPage = (units, versions) => {
   const others = versions.filter((v) => v.extension !== 'pdf');
   const href = (version, file) => `${version.name}/${file}.${version.extension}`;
 
-  const cards = units
-    .map((file) => {
+  const card = (file) => {
       const data = JSON.parse(fs.readFileSync(path.resolve('src', `${file}.json`), 'utf8'));
       // phrases ("Good idea.") are whole sentences; words from the word files have no example either
       const phrases = data.words.filter((w) => /[.!?]$/.test(w.en)).length;
@@ -49,7 +48,18 @@ const parentsPage = (units, versions) => {
             .join('\n          ')}
         </ul>
       </article>`;
-    })
+  };
+  // one group of cards per book: "more2-unit03" -> "MORE! 2"
+  const bookOf = (file) => `MORE! ${(/^more(\d+)/.exec(file) || [])[1] || ''}`.trim();
+  const books = [...new Set(units.map(bookOf))];
+  const cards = books
+    .map(
+      (book) => `
+  <h2 class="book-title">${escape(book)}</h2>
+  <div class="grid">
+${units.filter((file) => bookOf(file) === book).map(card).join('\n')}
+  </div>`,
+    )
     .join('\n');
 
   return `<!doctype html>
@@ -57,8 +67,8 @@ const parentsPage = (units, versions) => {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MORE! 1 Vocabulary – for parents</title>
-<meta name="description" content="English - German vocabulary from the book MORE! 1: printable worksheets and flashcard files for every unit.">
+<title>MORE! Vocabulary – for parents</title>
+<meta name="description" content="English - German vocabulary from the books MORE! 1 and MORE! 2: printable worksheets and flashcard files for every unit.">
 <style>
 ${baseStyle}
   main { max-width: 1080px; margin: 0 auto; padding: 32px 16px 64px; }
@@ -66,13 +76,14 @@ ${baseStyle}
   header p { margin: 0; color: var(--muted); }
   .book { margin-top: 12px; font-size: 0.875rem; color: var(--muted); }
   .grid {
-    display: grid; gap: 16px; margin: 32px 0 48px;
+    display: grid; gap: 16px; margin: 12px 0 40px;
     grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
   }
   .card {
     background: var(--surface); border: 2px solid var(--border);
     border-radius: 20px; padding: 20px;
   }
+  .book-title { margin: 32px 0 0; font-size: 1.5rem; }
   .card h2 { margin: 0; font-size: 1.25rem; }
   .meta { margin: 2px 0 16px; color: var(--muted); font-size: 0.875rem; }
   .pdfs { display: flex; gap: 8px; flex-wrap: wrap; }
@@ -94,17 +105,15 @@ ${baseStyle}
 <main>
   <header>
     <h1>For parents and teachers</h1>
-    <p>MORE! 1 vocabulary, English – German, by unit: printable worksheets and files for flashcard apps.</p>
-    <p class="book">Book: MORE! Workbook 1 · ISBN 978-3-7114-0001-7 · Helbling Verlagsgesellschaft mbH</p>
+    <p>MORE! 1 and MORE! 2 vocabulary, English – German, by unit: printable worksheets and files for flashcard apps.</p>
+    <p class="book">Books: MORE! Workbook 1 (ISBN 978-3-7114-0001-7) and MORE! Workbook 2 · Helbling Verlagsgesellschaft mbH</p>
     <div class="hero-cta">
       <a class="btn" href="trainer.html">Open the vocabulary trainer</a>
       <a class="btn secondary" href="vocabulary.html">Word list (all units)</a>
     </div>
   </header>
 
-  <div class="grid">
 ${cards}
-  </div>
 
   <section>
     <h2>Worksheets</h2>

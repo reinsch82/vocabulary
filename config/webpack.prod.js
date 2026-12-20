@@ -25,6 +25,22 @@ const units = [
   'more1-unit13',
   'more1-unit14',
   'more1-unit15',
+  // MORE! 2
+  'more2-unit01',
+  'more2-unit02',
+  'more2-unit03',
+  'more2-unit04',
+  'more2-unit05',
+  'more2-unit06',
+  'more2-unit07',
+  'more2-unit08',
+  'more2-unit09',
+  'more2-unit10',
+  'more2-unit11',
+  'more2-unit12',
+  'more2-unit13',
+  'more2-unit14',
+  'more2-unit15',
 ];
 
 const versions = [

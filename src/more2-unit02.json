@@ -1,0 +1,239 @@
+{
+  "name": "More! 2 - UNIT 2",
+  "words": [
+    {
+      "de": "Internetsicherheit",
+      "en": "online safety",
+      "example": "You can find helpful tips for online safety on this website.",
+      "example_de": "Auf dieser Website findest du hilfreiche Tipps zur Internetsicherheit."
+    },
+    {
+      "de": "Meinung",
+      "en": "opinion",
+      "example": "I always say my opinion.",
+      "example_de": "Ich sage immer meine Meinung."
+    },
+    {
+      "de": "Internetseite",
+      "en": "webpage",
+      "example": "Go online and read the webpage.",
+      "example_de": "Geh online und lies die Internetseite."
+    },
+    {
+      "de": "organisieren",
+      "en": "to organise",
+      "example": "I want to organise a surprise party for her birthday.",
+      "example_de": "Ich möchte eine Überraschungsparty zu ihrem Geburtstag organisieren."
+    },
+    {
+      "de": "Überraschungsparty",
+      "en": "surprise party",
+      "example": "They planned a surprise party.",
+      "example_de": "Sie planten eine Überraschungsparty."
+    },
+    {
+      "de": "Eintritt, Eintrittspreis",
+      "en": "admission fee",
+      "example": "The admission fee to enter the museum is 5 pounds.",
+      "example_de": "Der Eintritt ins Museum kostet 5 Pfund."
+    },
+    {
+      "de": "Künstler/Künstlerin",
+      "en": "artist",
+      "example": "He made this painting. He’s a great artist.",
+      "example_de": "Er hat dieses Gemälde gemacht. Er ist ein großartiger Künstler."
+    },
+    {
+      "de": "Ausstellung",
+      "en": "exhibition",
+      "example": "I’m going to see the new exhibition at the museum.",
+      "example_de": "Ich werde mir die neue Ausstellung im Museum ansehen."
+    },
+    {
+      "de": "dreckig, schmutzig",
+      "en": "dirty",
+      "example": "The floor was very dirty after the party.",
+      "example_de": "Der Boden war nach der Party sehr schmutzig."
+    },
+    {
+      "de": "modern",
+      "en": "modern",
+      "example": "The modern sculpture was missing.",
+      "example_de": "Die moderne Skulptur fehlte."
+    },
+    {
+      "de": "Museum",
+      "en": "museum",
+      "example": "She works in a museum.",
+      "example_de": "Sie arbeitet in einem Museum."
+    },
+    {
+      "de": "Teil von etw. sein",
+      "en": "to be part of",
+      "example": "The jacket was part of a sculpture.",
+      "example_de": "Die Jacke war Teil einer Skulptur."
+    },
+    {
+      "de": "Skulptur",
+      "en": "sculpture",
+      "example": "The sculpture is huge.",
+      "example_de": "Die Skulptur ist riesig."
+    },
+    {
+      "de": "wert sein",
+      "en": "to be worth",
+      "example": "The sculpture was worth a lot of money.",
+      "example_de": "Die Skulptur war viel Geld wert."
+    },
+    {
+      "de": "Was ist los?",
+      "en": "What’s the matter?",
+      "example": "What’s the matter? You look upset.",
+      "example_de": "Was ist los? Du siehst aufgebracht aus."
+    },
+    {
+      "de": "irgendjemand",
+      "en": "anyone",
+      "example": "Don’t give your computer password to anyone.",
+      "example_de": "Gib dein Computerpasswort an niemanden weiter."
+    },
+    {
+      "de": "Verhalten",
+      "en": "behaviour",
+      "example": "There is a lot of wrong behaviour on the web.",
+      "example_de": "Im Internet gibt es viel falsches Verhalten."
+    },
+    {
+      "de": "kontaktieren",
+      "en": "to contact",
+      "example": "Please contact us if you have any questions.",
+      "example_de": "Bitte kontaktiere uns, wenn du Fragen hast."
+    },
+    {
+      "de": "Unordnung, Durcheinander",
+      "en": "mess",
+      "example": "The garden was a mess.",
+      "example_de": "Der Garten war ein Durcheinander."
+    },
+    {
+      "de": "weitergeben",
+      "en": "to pass on",
+      "example": "Please pass on the message to your mum.",
+      "example_de": "Bitte gib die Nachricht an deine Mama weiter."
+    },
+    {
+      "de": "Passwort",
+      "en": "password",
+      "example": "Don’t give your computer password to other people.",
+      "example_de": "Gib dein Computerpasswort nicht an andere Leute weiter."
+    },
+    {
+      "de": "posten, einen Beitrag verfassen (online)",
+      "en": "to post",
+      "example": "Think before you post something.",
+      "example_de": "Denk nach, bevor du etwas postest."
+    },
+    {
+      "de": "Posting, Beitrag (online)",
+      "en": "posting",
+      "example": "Check who can see your posting.",
+      "example_de": "Überprüfe, wer dein Posting sehen kann."
+    },
+    {
+      "de": "solch, so (ein)",
+      "en": "such",
+      "example": "He isn’t the only one to make such a mistake.",
+      "example_de": "Er ist nicht der Einzige, der so einen Fehler macht."
+    },
+    {
+      "de": "Hinweis, Tipp",
+      "en": "tip",
+      "example": "Here is an important tip for when you go online.",
+      "example_de": "Hier ist ein wichtiger Tipp für die Zeit, wenn du online gehst."
+    },
+    {
+      "de": "möglich",
+      "en": "possible",
+      "example": "I can’t finish all this homework. It’s not possible.",
+      "example_de": "Ich kann diese ganzen Hausaufgaben nicht fertig machen. Es ist nicht möglich."
+    },
+    {
+      "de": "großartig, beeindruckend",
+      "en": "awesome",
+      "example": "Sport is awesome!",
+      "example_de": "Sport ist großartig!"
+    },
+    {
+      "de": "langweilig",
+      "en": "boring",
+      "example": "This film is very boring. I don’t want to watch it any more.",
+      "example_de": "Dieser Film ist sehr langweilig. Ich will ihn nicht mehr ansehen."
+    },
+    {
+      "de": "verwirrend",
+      "en": "confusing",
+      "example": "I don’t understand this exercise. It’s very confusing.",
+      "example_de": "Ich verstehe diese Übung nicht. Sie ist sehr verwirrend."
+    },
+    {
+      "de": "schwierig",
+      "en": "difficult",
+      "example": "I don’t think the text is difficult. It’s easy.",
+      "example_de": "Ich finde nicht, dass der Text schwierig ist. Er ist leicht."
+    },
+    {
+      "de": "spannend, aufregend",
+      "en": "exciting",
+      "example": "There’s an exciting film on TV this evening.",
+      "example_de": "Heute Abend gibt es einen spannenden Film im Fernsehen."
+    },
+    {
+      "de": "lustig, komisch",
+      "en": "funny",
+      "example": "That was funny. I laughed a lot.",
+      "example_de": "Das war lustig. Ich habe viel gelacht."
+    },
+    {
+      "de": "verlegen, beschämt",
+      "en": "embarrassed",
+      "example": "I was so embarrassed. I didn’t know what to say.",
+      "example_de": "Ich war so verlegen. Ich wusste nicht, was ich sagen sollte."
+    },
+    {
+      "de": "Teller",
+      "en": "plate",
+      "example": "The waiter puts the plate down.",
+      "example_de": "Der Kellner stellt den Teller hin."
+    },
+    {
+      "de": "Geheimnis",
+      "en": "secret",
+      "example": "Your secret is safe with me.",
+      "example_de": "Dein Geheimnis ist bei mir sicher."
+    },
+    {
+      "de": "verärgert, aufgebracht",
+      "en": "upset",
+      "example": "The little girl looked upset because she couldn’t have her favourite toy.",
+      "example_de": "Das kleine Mädchen sah aufgebracht aus, weil es sein Lieblingsspielzeug nicht haben konnte."
+    },
+    {
+      "de": "hinzufügen",
+      "en": "to add",
+      "example": "You should add a good title to the story.",
+      "example_de": "Du solltest der Geschichte einen guten Titel hinzufügen."
+    },
+    {
+      "de": "scheitern; durchfallen",
+      "en": "to fail",
+      "example": "I didn’t want to fail the test, so I studied very hard.",
+      "example_de": "Ich wollte beim Test nicht durchfallen, also lernte ich sehr fleißig."
+    },
+    {
+      "de": "Ich verspreche es.",
+      "en": "I promise.",
+      "example": "I’ll help you. I promise.",
+      "example_de": "Ich werde dir helfen. Ich verspreche es."
+    }
+  ]
+}

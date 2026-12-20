@@ -1,0 +1,323 @@
+{
+  "name": "More! 2 - UNIT 4",
+  "words": [
+    {
+      "de": "vor (zwei Tagen)",
+      "en": "(two days) ago",
+      "example": "Two days ago, I saw a crocodile.",
+      "example_de": "Vor zwei Tagen sah ich ein Krokodil."
+    },
+    {
+      "de": "Bauer/Bäuerin",
+      "en": "farmer",
+      "example": "A farmer saw a huge crocodile.",
+      "example_de": "Ein Bauer sah ein riesiges Krokodil."
+    },
+    {
+      "de": "Mensch",
+      "en": "human",
+      "example": "I wanted to show the animal that not all humans are bad.",
+      "example_de": "Ich wollte dem Tier zeigen, dass nicht alle Menschen böse sind."
+    },
+    {
+      "de": "unglaublich",
+      "en": "incredible",
+      "example": "That’s an incredible but true story.",
+      "example_de": "Das ist eine unglaubliche, aber wahre Geschichte."
+    },
+    {
+      "de": "gefährlich",
+      "en": "dangerous",
+      "example": "The taipan snake can be very dangerous.",
+      "example_de": "Die Taipan-Schlange kann sehr gefährlich sein."
+    },
+    {
+      "de": "haarig, stark behaart",
+      "en": "hairy",
+      "example": "My pet rat has got lots of fur. It’s very hairy.",
+      "example_de": "Meine Hausratte hat viel Fell. Sie ist sehr haarig."
+    },
+    {
+      "de": "schwer",
+      "en": "heavy",
+      "example": "This bag is too heavy. I can’t carry it.",
+      "example_de": "Diese Tasche ist zu schwer. Ich kann sie nicht tragen."
+    },
+    {
+      "de": "stark",
+      "en": "strong",
+      "example": "I’m not as strong as my best friend.",
+      "example_de": "Ich bin nicht so stark wie mein bester Freund."
+    },
+    {
+      "de": "Klimawandel",
+      "en": "climate change",
+      "example": "Many animals die because of climate change.",
+      "example_de": "Viele Tiere sterben wegen des Klimawandels."
+    },
+    {
+      "de": "schnell",
+      "en": "fast",
+      "example": "Cheetahs can run very fast.",
+      "example_de": "Geparde können sehr schnell laufen."
+    },
+    {
+      "de": "weiblich; Weibchen (Tierwelt)",
+      "en": "female",
+      "example": "The female is dark green.",
+      "example_de": "Das Weibchen ist dunkelgrün."
+    },
+    {
+      "de": "männlich",
+      "en": "male",
+      "example": "The male toad is golden red.",
+      "example_de": "Die männliche Kröte ist goldrot."
+    },
+    {
+      "de": "niemand",
+      "en": "nobody",
+      "example": "Nobody knows why the paradise parrot became extinct.",
+      "example_de": "Niemand weiß, warum der Paradiessittich ausgestorben ist."
+    },
+    {
+      "de": "Wissenschaftler/Wissenschaftlerin",
+      "en": "scientist",
+      "example": "I want to become a scientist and study animals.",
+      "example_de": "Ich will Wissenschaftler werden und Tiere erforschen."
+    },
+    {
+      "de": "aussterben",
+      "en": "to die out",
+      "example": "Many animals are dying out.",
+      "example_de": "Viele Tiere sterben aus."
+    },
+    {
+      "de": "weniger",
+      "en": "less",
+      "example": "The rhino was fast, but less than 60 km/h.",
+      "example_de": "Das Nashorn war schnell, aber weniger als 60 km/h."
+    },
+    {
+      "de": "tragen; übertragen",
+      "en": "to carry",
+      "example": "Mosquitos can carry malaria.",
+      "example_de": "Stechmücken können Malaria übertragen."
+    },
+    {
+      "de": "Zentimeter",
+      "en": "centimetre",
+      "example": "One centimetre is 10 millimetres.",
+      "example_de": "Ein Zentimeter sind 10 Millimeter."
+    },
+    {
+      "de": "Wüste",
+      "en": "desert",
+      "example": "There are no deserts in England.",
+      "example_de": "In England gibt es keine Wüsten."
+    },
+    {
+      "de": "sterben",
+      "en": "to die",
+      "example": "Millions of people die from malaria.",
+      "example_de": "Millionen von Menschen sterben an Malaria."
+    },
+    {
+      "de": "Säugetier",
+      "en": "mammal",
+      "example": "Elephants and lions are mammals.",
+      "example_de": "Elefanten und Löwen sind Säugetiere."
+    },
+    {
+      "de": "Tonne (1000 kg)",
+      "en": "ton",
+      "example": "One ton is 1000 kg.",
+      "example_de": "Eine Tonne sind 1000 kg."
+    },
+    {
+      "de": "giftig",
+      "en": "venomous",
+      "example": "A venomous animal produces poison to kill other animals.",
+      "example_de": "Ein giftiges Tier erzeugt Gift, um andere Tiere zu töten."
+    },
+    {
+      "de": "wiegen",
+      "en": "to weigh",
+      "example": "A python can weigh up to 100 kg.",
+      "example_de": "Ein Python kann bis zu 100 kg wiegen."
+    },
+    {
+      "de": "Länge",
+      "en": "length",
+      "example": "The maximum length is 6 m.",
+      "example_de": "Die maximale Länge beträgt 6 m."
+    },
+    {
+      "de": "Geschwindigkeit, Tempo",
+      "en": "speed",
+      "example": "Their speed on land is 8 km/h.",
+      "example_de": "Ihre Geschwindigkeit an Land beträgt 8 km/h."
+    },
+    {
+      "de": "intelligent",
+      "en": "intelligent",
+      "example": "Dolphins are very intelligent animals.",
+      "example_de": "Delfine sind sehr intelligente Tiere."
+    },
+    {
+      "de": "Grund",
+      "en": "reason",
+      "example": "Is there a reason why you don’t want to come over?",
+      "example_de": "Gibt es einen Grund, warum du nicht vorbeikommen willst?"
+    },
+    {
+      "de": "teilen; zeigen",
+      "en": "to share",
+      "example": "Share your notes with a partner.",
+      "example_de": "Teile deine Notizen mit einem Partner."
+    },
+    {
+      "de": "Glück",
+      "en": "luck",
+      "example": "What animal can bring us luck?",
+      "example_de": "Welches Tier kann uns Glück bringen?"
+    },
+    {
+      "de": "mächtig, kräftig",
+      "en": "powerful",
+      "example": "Rhinos are very powerful animals.",
+      "example_de": "Nashörner sind sehr kräftige Tiere."
+    },
+    {
+      "de": "schlau",
+      "en": "smart",
+      "example": "Cats are very smart animals.",
+      "example_de": "Katzen sind sehr schlaue Tiere."
+    },
+    {
+      "de": "Lastwagen",
+      "en": "truck",
+      "example": "A rhino can be bigger than a truck.",
+      "example_de": "Ein Nashorn kann größer als ein Lastwagen sein."
+    },
+    {
+      "de": "für immer",
+      "en": "forever",
+      "example": "We want to be best friends forever.",
+      "example_de": "Wir wollen für immer beste Freunde sein."
+    },
+    {
+      "de": "(be-)schützen",
+      "en": "to protect",
+      "example": "Our stones can protect you.",
+      "example_de": "Unsere Steine können dich beschützen."
+    },
+    {
+      "de": "Insekten",
+      "en": "insects",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Vögel",
+      "en": "birds",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Säugetiere",
+      "en": "mammals",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Reptilien",
+      "en": "reptiles",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Stechmücke, Moskito",
+      "en": "mosquito",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Taube",
+      "en": "pigeon",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Papagei",
+      "en": "parrot",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Strauß",
+      "en": "ostrich",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Schimpanse",
+      "en": "chimpanzee",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Delfin",
+      "en": "dolphin",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Giraffe",
+      "en": "giraffe",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Antilope",
+      "en": "antelope",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Fledermaus",
+      "en": "bat",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Wal",
+      "en": "whale",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Nashorn",
+      "en": "rhino",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Gepard",
+      "en": "cheetah",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Anakonda",
+      "en": "anaconda",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Krokodil",
+      "en": "crocodile",
+      "example": "",
+      "example_de": ""
+    }
+  ]
+}

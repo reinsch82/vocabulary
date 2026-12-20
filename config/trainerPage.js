@@ -6,6 +6,12 @@ const { baseStyle, footer, nav, pip, icons } = require('./pageStyle');
 // the browser part (home, unit selection, practice round, summary)
 const script = fs.readFileSync(path.resolve(__dirname, 'trainerApp.js'), 'utf8');
 
+// "more2-unit03" -> "MORE! 2"
+const bookName = (file) => {
+  const m = /^more(\d+)/.exec(file);
+  return m ? `MORE! ${m[1]}` : 'MORE!';
+};
+
 // "More! 1 - UNIT 1" -> "Unit 1"
 const shortName = (name) => {
   const m = /(\d+)\s*$/.exec(name);
@@ -76,6 +82,8 @@ const style = `
 
   /* unit selection */
   .seg { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; padding: 4px; margin: 12px 0 4px; border-radius: 16px; background: var(--accent-soft); }
+  .seg.books { grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); margin-bottom: 8px; }
+  .seg.books label { font: 600 1.0625rem var(--display); }
   .seg label { position: relative; min-height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 12px; font-size: 0.9375rem; font-weight: 700; cursor: pointer; text-align: center; }
   .seg input, .unit input, .switch input { position: absolute; opacity: 0; pointer-events: none; }
   .seg label:has(input:checked) { background: var(--surface); color: var(--link); box-shadow: 0 2px 0 var(--border); }
@@ -231,16 +239,25 @@ const style = `
 const trainerPage = (units, start = 'setup') => {
   const data = units.map((file) => {
     const json = JSON.parse(fs.readFileSync(path.resolve('src', `${file}.json`), 'utf8'));
-    return { id: file, name: json.name, short: shortName(json.name), words: json.words };
+    return { id: file, name: json.name, short: shortName(json.name), book: bookName(file), words: json.words };
   });
+
+  const books = [...new Set(data.map((u) => u.book))];
+  // only shown when there is more than one book
+  const bookSwitch =
+    books.length > 1
+      ? `<div class="seg books" role="radiogroup" aria-label="Book">
+      ${books.map((b) => `<label><input type="radio" name="book" value="${b}">${b}</label>`).join('\n      ')}
+    </div>`
+      : '';
 
   return `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>MORE! 1 Trainer</title>
-<meta name="description" content="Practise the MORE! 1 vocabulary online with flashcards and spaced repetition.">
+<title>MORE! Trainer</title>
+<meta name="description" content="Practise the MORE! 1 and MORE! 2 vocabulary online with flashcards and spaced repetition.">
 <style>
 ${baseStyle}${style}
 </style>
@@ -249,7 +266,7 @@ ${baseStyle}${style}
 <main>
   <section id="home" data-screen hidden>
     <div class="top">
-      <span class="brand">MORE! 1 Trainer</span>
+      <span class="brand">MORE! Trainer</span>
       <span class="xp-chip" id="home-xp" hidden>${icons.star}<span id="home-xp-value"></span></span>
     </div>
     <div class="hello">
@@ -298,6 +315,7 @@ ${footer}
       <h1>Choose your units</h1>
       <span><button class="link" id="all" type="button">All</button><button class="link" id="none" type="button">None</button></span>
     </div>
+    ${bookSwitch}
     <div class="seg" role="radiogroup" aria-label="What to practise">
       <label title="Words: Deutsch → English"><input type="radio" name="mode" value="de-en">DE → EN</label>
       <label title="Words: English → Deutsch"><input type="radio" name="mode" value="en-de">EN → DE</label>

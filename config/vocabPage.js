@@ -115,8 +115,8 @@ ${unit.words
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MORE! 1 Word List</title>
-<meta name="description" content="All MORE! 1 vocabulary and example sentences, English and German, by unit.">
+<title>MORE! Word List</title>
+<meta name="description" content="All MORE! 1 and MORE! 2 vocabulary and example sentences, English and German, by unit.">
 <style>
 ${baseStyle}
   main { max-width: 1080px; margin: 0 auto; padding: 24px 16px 64px; }
@@ -185,7 +185,7 @@ ${baseStyle}
 <body class="has-nav">
 <main>
   <div class="top">
-    <h1>MORE! 1 Word List</h1>
+    <h1>MORE! Word List</h1>
   </div>
 
   <div class="tools">

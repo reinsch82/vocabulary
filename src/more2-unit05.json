@@ -1,0 +1,299 @@
+{
+  "name": "More! 2 - UNIT 5",
+  "words": [
+    {
+      "de": "überqueren",
+      "en": "to cross",
+      "example": "We have to cross the street.",
+      "example_de": "Wir müssen die Straße überqueren."
+    },
+    {
+      "de": "(Land-)Karte",
+      "en": "map",
+      "example": "You can see where you are on the map.",
+      "example_de": "Auf der Karte kannst du sehen, wo du bist."
+    },
+    {
+      "de": "zweiter/zweite/zweites; Sekunde",
+      "en": "second",
+      "example": "Take the second right.",
+      "example_de": "Nimm die zweite Straße rechts."
+    },
+    {
+      "de": "geradeaus weitergehen",
+      "en": "to go straight on",
+      "example": "Go straight on, then turn left.",
+      "example_de": "Geh geradeaus weiter, dann bieg links ab."
+    },
+    {
+      "de": "Flughafen",
+      "en": "airport",
+      "example": "His son picked him up from the airport.",
+      "example_de": "Sein Sohn holte ihn vom Flughafen ab."
+    },
+    {
+      "de": "umsteigen",
+      "en": "to change trains",
+      "example": "We have to change trains at Waterloo Station.",
+      "example_de": "Wir müssen am Bahnhof Waterloo umsteigen."
+    },
+    {
+      "de": "meistens",
+      "en": "most of the time",
+      "example": "In Ireland, it rains most of the time.",
+      "example_de": "In Irland regnet es meistens."
+    },
+    {
+      "de": "Tasche (bei Kleidungsstücken)",
+      "en": "pocket",
+      "example": "He put his ticket into his coat pocket.",
+      "example_de": "Er steckte seine Fahrkarte in seine Manteltasche."
+    },
+    {
+      "de": "langsam",
+      "en": "slow",
+      "example": "Tortoises are slow animals.",
+      "example_de": "Schildkröten sind langsame Tiere."
+    },
+    {
+      "de": "irgendwo",
+      "en": "somewhere",
+      "example": "He hoped to see his son somewhere.",
+      "example_de": "Er hoffte, seinen Sohn irgendwo zu sehen."
+    },
+    {
+      "de": "U-Bahn",
+      "en": "underground",
+      "example": "They went into London by underground.",
+      "example_de": "Sie fuhren mit der U-Bahn nach London hinein."
+    },
+    {
+      "de": "Marktplatz",
+      "en": "market square",
+      "example": "We can meet on market square.",
+      "example_de": "Wir können uns am Marktplatz treffen."
+    },
+    {
+      "de": "einfach",
+      "en": "simply",
+      "example": "Then simply go ahead.",
+      "example_de": "Dann geh einfach weiter."
+    },
+    {
+      "de": "Kommentar",
+      "en": "comment",
+      "example": "Who wrote the positive comment?",
+      "example_de": "Wer hat den positiven Kommentar geschrieben?"
+    },
+    {
+      "de": "kommentieren",
+      "en": "to comment",
+      "example": "You can comment on the postings.",
+      "example_de": "Du kannst die Postings kommentieren."
+    },
+    {
+      "de": "Feedback",
+      "en": "feedback",
+      "example": "You can give positive and negative feedback.",
+      "example_de": "Du kannst positives und negatives Feedback geben."
+    },
+    {
+      "de": "Gast",
+      "en": "guest",
+      "example": "She invited ten guests to dinner.",
+      "example_de": "Sie lud zehn Gäste zum Abendessen ein."
+    },
+    {
+      "de": "anbieten",
+      "en": "to offer",
+      "example": "We offer you three nights for the price of two.",
+      "example_de": "Wir bieten Ihnen drei Nächte zum Preis von zwei an."
+    },
+    {
+      "de": "Eröffnung",
+      "en": "opening",
+      "example": "There is a new shopping centre opening.",
+      "example_de": "Es gibt die Eröffnung eines neuen Einkaufszentrums."
+    },
+    {
+      "de": "positiv",
+      "en": "positive",
+      "example": "Write a positive comment.",
+      "example_de": "Schreib einen positiven Kommentar."
+    },
+    {
+      "de": "Rezension",
+      "en": "review",
+      "example": "The restaurant got a bad review online.",
+      "example_de": "Das Restaurant bekam online eine schlechte Rezension."
+    },
+    {
+      "de": "der/die/das schlechteste",
+      "en": "the worst",
+      "example": "Luigi’s pizza is the worst pizza ever!",
+      "example_de": "Luigis Pizza ist die schlechteste Pizza aller Zeiten!"
+    },
+    {
+      "de": "stören",
+      "en": "to bother",
+      "example": "I’m sorry to bother you.",
+      "example_de": "Es tut mir leid, dich zu stören."
+    },
+    {
+      "de": "Bushaltestelle",
+      "en": "bus stop",
+      "example": "I saw her standing at the bus stop waiting for the bus to arrive.",
+      "example_de": "Ich sah sie an der Bushaltestelle stehen und auf den Bus warten."
+    },
+    {
+      "de": "(Spring-)Brunnen",
+      "en": "fountain",
+      "example": "There’s a big fountain at market square.",
+      "example_de": "Am Marktplatz gibt es einen großen Springbrunnen."
+    },
+    {
+      "de": "unterbrechen",
+      "en": "to interrupt",
+      "example": "You can interrupt politely.",
+      "example_de": "Du kannst höflich unterbrechen."
+    },
+    {
+      "de": "höflich",
+      "en": "politely",
+      "example": "You should always ask politely and say please.",
+      "example_de": "Du solltest immer höflich fragen und bitte sagen."
+    },
+    {
+      "de": "Verkehrsampel",
+      "en": "traffic lights",
+      "example": "Turn left at the traffic lights.",
+      "example_de": "Bieg bei der Ampel links ab."
+    },
+    {
+      "de": "Kino",
+      "en": "cinema",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Kirche",
+      "en": "church",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Apotheke, Drogerie",
+      "en": "chemist’s",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Bank",
+      "en": "bank",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Restaurant",
+      "en": "restaurant",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Bahnhof",
+      "en": "railway station",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Touristeninformation",
+      "en": "tourist office",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Musikgeschäft",
+      "en": "music shop",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Postamt",
+      "en": "post office",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Supermarkt",
+      "en": "supermarket",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Krankenhaus",
+      "en": "hospital",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Polizeistation",
+      "en": "police station",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "vorbeigehen (an)",
+      "en": "to go past",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "geradeaus gehen",
+      "en": "to go straight ahead",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "die Straße überqueren",
+      "en": "to cross the street",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "links abbiegen",
+      "en": "to turn left",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "die zweite Straße rechts nehmen",
+      "en": "to take the second right",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "um die Ecke",
+      "en": "round the corner",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "bis zu",
+      "en": "as far as",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "gegenüber",
+      "en": "opposite",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "neben",
+      "en": "next to",
+      "example": "",
+      "example_de": ""
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "name": "More! 2 - UNIT 1",
+  "words": [
+    {
+      "de": "froh",
+      "en": "glad",
+      "example": "I was glad to stay at home.",
+      "example_de": "Ich war froh, zu Hause zu bleiben."
+    },
+    {
+      "de": "Kilometer",
+      "en": "kilometre",
+      "example": "My school is one kilometre from my house.",
+      "example_de": "Meine Schule ist einen Kilometer von meinem Haus entfernt."
+    },
+    {
+      "de": "zu Hause bleiben",
+      "en": "to stay at home",
+      "example": "Are you going to stay at home?",
+      "example_de": "Wirst du zu Hause bleiben?"
+    },
+    {
+      "de": "reisen",
+      "en": "to travel",
+      "example": "Did you travel far?",
+      "example_de": "Bist du weit gereist?"
+    },
+    {
+      "de": "sobald (wie)",
+      "en": "as soon as",
+      "example": "I do my homework as soon as I get home.",
+      "example_de": "Ich mache meine Hausaufgaben, sobald ich nach Hause komme."
+    },
+    {
+      "de": "sich anziehen",
+      "en": "to get dressed",
+      "example": "I get dressed at 7.45.",
+      "example_de": "Ich ziehe mich um 7.45 Uhr an."
+    },
+    {
+      "de": "spazieren gehen",
+      "en": "to go for a walk",
+      "example": "I go for a walk with my dog.",
+      "example_de": "Ich gehe mit meinem Hund spazieren."
+    },
+    {
+      "de": "Unterrichtsstunde",
+      "en": "lesson",
+      "example": "Our first lesson starts at 7.30 a.m.",
+      "example_de": "Unsere erste Unterrichtsstunde beginnt um 7.30 Uhr."
+    },
+    {
+      "de": "(vor-/zu-)bereiten",
+      "en": "to prepare",
+      "example": "I help my mum to prepare food for our supper.",
+      "example_de": "Ich helfe meiner Mama, das Essen für unser Abendessen zuzubereiten."
+    },
+    {
+      "de": "anziehen (Kleidung)",
+      "en": "to put on",
+      "example": "After breakfast, I put on my school uniform.",
+      "example_de": "Nach dem Frühstück ziehe ich meine Schuluniform an."
+    },
+    {
+      "de": "Abendessen",
+      "en": "supper",
+      "example": "I do my homework after supper.",
+      "example_de": "Ich mache meine Hausaufgaben nach dem Abendessen."
+    },
+    {
+      "de": "täglich",
+      "en": "daily",
+      "example": "My daily routine starts when I get up in the morning.",
+      "example_de": "Mein täglicher Ablauf beginnt, wenn ich in der Früh aufstehe."
+    },
+    {
+      "de": "Kalender",
+      "en": "calendar",
+      "example": "It’s like a big calendar.",
+      "example_de": "Es ist wie ein großer Kalender."
+    },
+    {
+      "de": "Großmutter",
+      "en": "grandmother",
+      "example": "My grandmother lives in Mexico.",
+      "example_de": "Meine Großmutter lebt in Mexiko."
+    },
+    {
+      "de": "Witz",
+      "en": "joke",
+      "example": "It wasn’t a joke.",
+      "example_de": "Es war kein Witz."
+    },
+    {
+      "de": "furchterregend; unheimlich",
+      "en": "scary",
+      "example": "My family and I had a scary holiday.",
+      "example_de": "Meine Familie und ich hatten einen unheimlichen Urlaub."
+    },
+    {
+      "de": "Frühling",
+      "en": "spring",
+      "example": "In the spring and summer, the shadows of the steps look like a huge snake.",
+      "example_de": "Im Frühling und Sommer sehen die Schatten der Stufen wie eine riesige Schlange aus."
+    },
+    {
+      "de": "Gebiet, Region",
+      "en": "area",
+      "example": "There are lots of snakes in the area.",
+      "example_de": "Es gibt viele Schlangen in dem Gebiet."
+    },
+    {
+      "de": "buchen",
+      "en": "to book",
+      "example": "You can book your holiday today.",
+      "example_de": "Du kannst deinen Urlaub heute buchen."
+    },
+    {
+      "de": "beliebt",
+      "en": "popular",
+      "example": "Chichen Itza is a popular tourist attraction.",
+      "example_de": "Chichen Itza ist eine beliebte Touristenattraktion."
+    },
+    {
+      "de": "Schatten",
+      "en": "shadow",
+      "example": "You can see a shadow move down the side of the pyramid steps.",
+      "example_de": "Man kann sehen, wie sich ein Schatten an der Seite der Pyramidenstufen hinunterbewegt."
+    },
+    {
+      "de": "besuchen, besichtigen",
+      "en": "to visit",
+      "example": "A lot of tourists visit the Mayan city of Chichen Itza.",
+      "example_de": "Viele Touristen besichtigen die Maya-Stadt Chichen Itza."
+    },
+    {
+      "de": "bunt, farbenfroh",
+      "en": "colourful",
+      "example": "There are many colourful parrots at the zoo.",
+      "example_de": "Im Zoo gibt es viele bunte Papageien."
+    },
+    {
+      "de": "entlang",
+      "en": "along",
+      "example": "Snakes slide along the ground.",
+      "example_de": "Schlangen gleiten den Boden entlang."
+    },
+    {
+      "de": "kriechen",
+      "en": "to crawl",
+      "example": "Snakes crawl around rocks and stones.",
+      "example_de": "Schlangen kriechen um Felsen und Steine herum."
+    },
+    {
+      "de": "sich ausruhen",
+      "en": "to take a rest",
+      "example": "I take a rest after school.",
+      "example_de": "Ich ruhe mich nach der Schule aus."
+    },
+    {
+      "de": "(Schul-)Fach",
+      "en": "(school) subject",
+      "example": "English is my favourite subject.",
+      "example_de": "Englisch ist mein Lieblingsfach."
+    },
+    {
+      "de": "Pause",
+      "en": "break",
+      "example": "After the break, we have history.",
+      "example_de": "Nach der Pause haben wir Geschichte."
+    },
+    {
+      "de": "Stundenplan",
+      "en": "timetable",
+      "example": "She has four English lessons in her timetable.",
+      "example_de": "Sie hat vier Englischstunden in ihrem Stundenplan."
+    },
+    {
+      "de": "Radweg",
+      "en": "bicycle lane",
+      "example": "There’s a new bicycle lane in my town.",
+      "example_de": "In meiner Stadt gibt es einen neuen Radweg."
+    },
+    {
+      "de": "König",
+      "en": "king",
+      "example": "A king can make the rules.",
+      "example_de": "Ein König kann die Regeln machen."
+    },
+    {
+      "de": "laut, geräuschvoll",
+      "en": "noisy",
+      "example": "I don’t like noisy people.",
+      "example_de": "Ich mag keine lauten Leute."
+    },
+    {
+      "de": "Königin",
+      "en": "queen",
+      "example": "A queen can make the rules.",
+      "example_de": "Eine Königin kann die Regeln machen."
+    },
+    {
+      "de": "Müll, Abfall",
+      "en": "rubbish",
+      "example": "A big problem in our area is rubbish in the street.",
+      "example_de": "Ein großes Problem in unserer Gegend ist Müll auf der Straße."
+    },
+    {
+      "de": "Geografie",
+      "en": "geography",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Bildnerische Erziehung, Kunst",
+      "en": "art",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Geschichte",
+      "en": "history",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Mathematik",
+      "en": "maths",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Naturwissenschaften",
+      "en": "science",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Bewegung und Sport, Turnen",
+      "en": "physical education (PE)",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Englisch",
+      "en": "English",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Französisch",
+      "en": "French",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Musik",
+      "en": "music",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Informatik",
+      "en": "information technology (IT)",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Technik und Design, Werken",
+      "en": "design and technology",
+      "example": "",
+      "example_de": ""
+    }
+  ]
+}

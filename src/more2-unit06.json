@@ -1,0 +1,311 @@
+{
+  "name": "More! 2 - UNIT 6",
+  "words": [
+    {
+      "de": "unten; unterer/untere/unteres",
+      "en": "bottom",
+      "example": "The lake is on the bottom left corner of the picture.",
+      "example_de": "Der See ist in der linken unteren Ecke des Bildes."
+    },
+    {
+      "de": "linker/linke/linkes",
+      "en": "left-hand",
+      "example": "On the left-hand side there’s a lake.",
+      "example_de": "Auf der linken Seite ist ein See."
+    },
+    {
+      "de": "Mitte",
+      "en": "middle",
+      "example": "We sat around the campfire in the middle of the forest.",
+      "example_de": "Wir saßen mitten im Wald um das Lagerfeuer."
+    },
+    {
+      "de": "rechter/rechte/rechtes",
+      "en": "right-hand",
+      "example": "On the right-hand side there’s a waterfall.",
+      "example_de": "Auf der rechten Seite ist ein Wasserfall."
+    },
+    {
+      "de": "Anorak",
+      "en": "anorak",
+      "example": "Wear an anorak near the waterfall.",
+      "example_de": "Trag in der Nähe des Wasserfalls einen Anorak."
+    },
+    {
+      "de": "Schutzhelm",
+      "en": "hard hat",
+      "example": "Wear a hard hat when building a tree house.",
+      "example_de": "Trag einen Schutzhelm, wenn du ein Baumhaus baust."
+    },
+    {
+      "de": "völlig, absolut",
+      "en": "absolutely",
+      "example": "The guides were absolutely furious!",
+      "example_de": "Die Betreuer waren völlig wütend!"
+    },
+    {
+      "de": "eigentlich; tatsächlich",
+      "en": "actually",
+      "example": "The rest of the day was actually fun.",
+      "example_de": "Der Rest des Tages hat tatsächlich Spaß gemacht."
+    },
+    {
+      "de": "Abenteuercamp",
+      "en": "adventure camp",
+      "example": "The children are going to spend some days at the adventure camp.",
+      "example_de": "Die Kinder werden einige Tage im Abenteuercamp verbringen."
+    },
+    {
+      "de": "Angst haben (vor)",
+      "en": "to be afraid (of)",
+      "example": "He wasn’t afraid of the ghost.",
+      "example_de": "Er hatte keine Angst vor dem Geist."
+    },
+    {
+      "de": "obwohl",
+      "en": "although",
+      "example": "I enjoyed it, although I wasn’t good at it.",
+      "example_de": "Es hat mir gefallen, obwohl ich nicht gut darin war."
+    },
+    {
+      "de": "sich kümmern",
+      "en": "to care",
+      "example": "The boy didn’t care.",
+      "example_de": "Den Buben kümmerte es nicht."
+    },
+    {
+      "de": "Fahrt",
+      "en": "drive",
+      "example": "It was a short drive into the forest.",
+      "example_de": "Es war eine kurze Fahrt in den Wald."
+    },
+    {
+      "de": "Tor",
+      "en": "gate",
+      "example": "There was a huge gate with a big sign on it.",
+      "example_de": "Da war ein riesiges Tor mit einem großen Schild darauf."
+    },
+    {
+      "de": "etw. gut können, gut in etw. sein",
+      "en": "to be good at sth.",
+      "example": "I wasn’t very good at building a tree house.",
+      "example_de": "Ich war nicht sehr gut darin, ein Baumhaus zu bauen."
+    },
+    {
+      "de": "es war einmal",
+      "en": "once upon a time",
+      "example": "Once upon a time, there was a young boy who lived in this forest.",
+      "example_de": "Es war einmal ein kleiner Bub, der in diesem Wald lebte."
+    },
+    {
+      "de": "Schaf",
+      "en": "sheep (pl sheep)",
+      "example": "There were lots of sheep in the fields.",
+      "example_de": "Auf den Feldern waren viele Schafe."
+    },
+    {
+      "de": "Schäfer/Schäferin",
+      "en": "shepherd",
+      "example": "The shepherd boy loved to play in the forest.",
+      "example_de": "Der Schäferbub liebte es, im Wald zu spielen."
+    },
+    {
+      "de": "vertrauen",
+      "en": "to trust",
+      "example": "Follow me! You can trust me.",
+      "example_de": "Folge mir! Du kannst mir vertrauen."
+    },
+    {
+      "de": "Weile",
+      "en": "while",
+      "example": "We chatted with our friends for a while.",
+      "example_de": "Wir plauderten eine Weile mit unseren Freunden."
+    },
+    {
+      "de": "abspülen, abwaschen",
+      "en": "to wash up",
+      "example": "We don’t have to wash up.",
+      "example_de": "Wir müssen nicht abwaschen."
+    },
+    {
+      "de": "lebendig, am Leben",
+      "en": "alive",
+      "example": "Darkman is alive.",
+      "example_de": "Darkman ist am Leben."
+    },
+    {
+      "de": "Schrei",
+      "en": "cry",
+      "example": "The children hear a cry for help.",
+      "example_de": "Die Kinder hören einen Hilfeschrei."
+    },
+    {
+      "de": "Ich bin jetzt weg.",
+      "en": "I’m off now.",
+      "example": "I’m off now. Bye.",
+      "example_de": "Ich bin jetzt weg. Tschüss."
+    },
+    {
+      "de": "Du Armer/Arme!",
+      "en": "Poor you!",
+      "example": "Poor you! You look very hungry.",
+      "example_de": "Du Armer! Du siehst sehr hungrig aus."
+    },
+    {
+      "de": "Erlaubnis",
+      "en": "permission",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Sterne",
+      "en": "stars",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Berge",
+      "en": "mountains",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Mond",
+      "en": "moon",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Sonne",
+      "en": "sun",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Hügel",
+      "en": "hill",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Tal",
+      "en": "valley",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Meer",
+      "en": "sea",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Feld",
+      "en": "field",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Strand",
+      "en": "beach",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Dorf",
+      "en": "village",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "See",
+      "en": "lake",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Stadt",
+      "en": "town",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Wald",
+      "en": "forest",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Straße",
+      "en": "road",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Fluss",
+      "en": "river",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Autobahn",
+      "en": "motorway",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "ein Baumhaus bauen",
+      "en": "to build a tree house",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Wasserfall",
+      "en": "waterfall",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Lager, Camp",
+      "en": "camp",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Schwimmweste",
+      "en": "life jacket",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Führer/Führerin, Betreuer/Betreuerin",
+      "en": "guide",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Felsklettern",
+      "en": "rock climbing",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Kanu",
+      "en": "canoe",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Lagerfeuer",
+      "en": "campfire",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Kanufahren",
+      "en": "canoeing",
+      "example": "",
+      "example_de": ""
+    }
+  ]
+}

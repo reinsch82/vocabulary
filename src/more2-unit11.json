@@ -1,0 +1,329 @@
+{
+  "name": "More! 2 - UNIT 11",
+  "words": [
+    {
+      "de": "Möbel",
+      "en": "furniture",
+      "example": "In our house, there’s lots of furniture.",
+      "example_de": "In unserem Haus gibt es viele Möbel."
+    },
+    {
+      "de": "wessen",
+      "en": "whose",
+      "example": "Whose pen is this?",
+      "example_de": "Wessen Stift ist das?"
+    },
+    {
+      "de": "Amerikaner/in; amerikanisch",
+      "en": "American",
+      "example": "My mom is American.",
+      "example_de": "Meine Mama ist Amerikanerin."
+    },
+    {
+      "de": "Keller",
+      "en": "cellar",
+      "example": "There’s a big cellar underneath our house.",
+      "example_de": "Unter unserem Haus gibt es einen großen Keller."
+    },
+    {
+      "de": "Zentralasien",
+      "en": "Central Asia",
+      "example": "The Mongolian people in Central Asia move their houses a lot.",
+      "example_de": "Die Mongolen in Zentralasien ziehen oft mit ihren Häusern um."
+    },
+    {
+      "de": "Elektrizität",
+      "en": "electricity",
+      "example": "The trailers can be connected to electricity and water.",
+      "example_de": "Die Wohnwagen können an Strom und Wasser angeschlossen werden."
+    },
+    {
+      "de": "treiben; schweben",
+      "en": "to float",
+      "example": "Fifty islands of reed float on the water.",
+      "example_de": "Fünfzig Inseln aus Schilf treiben auf dem Wasser."
+    },
+    {
+      "de": "beweglich",
+      "en": "moveable",
+      "example": "The Mongolian people have moveable houses.",
+      "example_de": "Die Mongolen haben bewegliche Häuser."
+    },
+    {
+      "de": "unterhalb",
+      "en": "underneath",
+      "example": "There might be a cellar underneath the house.",
+      "example_de": "Unterhalb des Hauses gibt es vielleicht einen Keller."
+    },
+    {
+      "de": "transportieren",
+      "en": "to transport",
+      "example": "They can transport their homes.",
+      "example_de": "Sie können ihre Häuser transportieren."
+    },
+    {
+      "de": "Hängematte",
+      "en": "hammock",
+      "example": "I have a new hammock. I like sleeping in it.",
+      "example_de": "Ich habe eine neue Hängematte. Ich schlafe gern darin."
+    },
+    {
+      "de": "Baumwolle",
+      "en": "cotton",
+      "example": "My jacket is made of cotton.",
+      "example_de": "Meine Jacke ist aus Baumwolle."
+    },
+    {
+      "de": "Leder",
+      "en": "leather",
+      "example": "She doesn’t wear leather shoes because she wants to protect animals.",
+      "example_de": "Sie trägt keine Lederschuhe, weil sie Tiere schützen will."
+    },
+    {
+      "de": "Material",
+      "en": "material",
+      "example": "What material did they use to build this house?",
+      "example_de": "Welches Material haben sie verwendet, um dieses Haus zu bauen?"
+    },
+    {
+      "de": "Metall",
+      "en": "metal",
+      "example": "It’s made of metal.",
+      "example_de": "Es ist aus Metall."
+    },
+    {
+      "de": "Muster",
+      "en": "pattern",
+      "example": "The shirt has a striped pattern.",
+      "example_de": "Das Hemd hat ein gestreiftes Muster."
+    },
+    {
+      "de": "einfarbig",
+      "en": "plain",
+      "example": "It’s plain white.",
+      "example_de": "Es ist einfarbig weiß."
+    },
+    {
+      "de": "Plastik",
+      "en": "plastic",
+      "example": "This bottle is made of plastic.",
+      "example_de": "Diese Flasche ist aus Plastik."
+    },
+    {
+      "de": "Teich",
+      "en": "pond",
+      "example": "She falls in the pond.",
+      "example_de": "Sie fällt in den Teich."
+    },
+    {
+      "de": "(Sitz-)Platz",
+      "en": "seat",
+      "example": "Take a seat.",
+      "example_de": "Nimm Platz."
+    },
+    {
+      "de": "gepunktet",
+      "en": "spotted",
+      "example": "I can’t find my spotted sunglasses.",
+      "example_de": "Ich kann meine gepunktete Sonnenbrille nicht finden."
+    },
+    {
+      "de": "Band",
+      "en": "strap",
+      "example": "I’ve got a watch with a blue strap.",
+      "example_de": "Ich habe eine Uhr mit einem blauen Band."
+    },
+    {
+      "de": "gestreift",
+      "en": "striped",
+      "example": "My T-shirt is striped.",
+      "example_de": "Mein T-Shirt ist gestreift."
+    },
+    {
+      "de": "meiner/meine/meines",
+      "en": "mine",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "deiner/deine/deines; eurer/eure/eures",
+      "en": "yours",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "seiner/seine/seines",
+      "en": "his",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "ihrer/ihre/ihres (von ihr)",
+      "en": "hers",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "unserer/unsere/unseres",
+      "en": "ours",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "ihrer/ihre/ihres (von ihnen)",
+      "en": "theirs",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Kleiderschrank",
+      "en": "wardrobe",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Bett",
+      "en": "bed",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Nachttisch",
+      "en": "bedside table",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Teppich, Teppichboden",
+      "en": "carpet",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Vorhang",
+      "en": "curtain",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Herd",
+      "en": "cooker",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Lampe",
+      "en": "lamp",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Heizkörper",
+      "en": "radiator",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Spüle, Abwasch",
+      "en": "sink",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Lehnstuhl, Sessel",
+      "en": "armchair",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Sofa",
+      "en": "sofa",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Schrank",
+      "en": "cupboard",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Tisch",
+      "en": "table",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Stuhl",
+      "en": "chair",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "(kleiner) Teppich",
+      "en": "rug",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Dach",
+      "en": "roof",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Wohnwagen",
+      "en": "trailer (American English)",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Wand; Mauer",
+      "en": "wall",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Fenster",
+      "en": "window",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Baumhaus",
+      "en": "tree house",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Treppenhaus, Stiege",
+      "en": "staircase",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Insel",
+      "en": "island",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Stelzen",
+      "en": "stilts",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Schilf",
+      "en": "reed",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Boden",
+      "en": "ground",
+      "example": "",
+      "example_de": ""
+    }
+  ]
+}

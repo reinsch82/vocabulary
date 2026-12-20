@@ -14,7 +14,7 @@ const LEVELS = [
   [0, 'Starter'], [200, 'Explorer'], [600, 'Word Collector'], [1200, 'Word Builder'],
   [2000, 'Word Expert'], [3000, 'Word Master'], [4500, 'Word Champion'], [6500, 'Word Legend'],
 ];
-const WORD_STEPS = [10, 25, 50, 100, 150, 200, 300, 400, 500, 600, 700, 800];
+const WORD_STEPS = [10, 25, 50, 100, 150, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1200, 1400, 1600, 1800, 2000];
 
 const MODES = {
   'de-en': { label: 'Words: Deutsch → English', short: 'DE → EN', dir: 'Deutsch → English', ask: 'de', answer: 'en', hint: 'example_de', answerHint: 'example', answerLang: 'en' },
@@ -98,8 +98,10 @@ const isLearned = (u, w) =>
     return p && p.box >= MASTERED;
   });
 const learnedIn = (u) => u.words.filter((w) => isLearned(u, w)).length;
-const TOTAL_WORDS = UNITS.reduce((n, u) => n + u.words.length, 0);
-const totalLearned = () => UNITS.reduce((n, u) => n + learnedIn(u), 0);
+const countWords = (units) => units.reduce((n, u) => n + u.words.length, 0);
+const countLearned = (units) => units.reduce((n, u) => n + learnedIn(u), 0);
+const TOTAL_WORDS = countWords(UNITS); // all books
+const totalLearned = () => countLearned(UNITS);
 const hasProgress = () => Object.keys(state.progress).length > 0;
 
 // --- answer checking (typing mode) -----------------------------------------
@@ -174,10 +176,23 @@ const replay = (node, cls) => {
 // --- settings --------------------------------------------------------------
 const settings = Object.assign({ units: [], mode: 'de-en', typing: false, motion: true }, state.settings);
 if (!MODES[settings.mode]) settings.mode = 'de-en';
-settings.units = settings.units.filter((id) => UNITS.some((u) => u.id === id));
-const urlUnit = new URLSearchParams(location.search).get('unit');
-if (urlUnit && UNITS.some((u) => u.id === urlUnit)) settings.units = [urlUnit];
-if (!settings.units.length) settings.units = [UNITS[0].id];
+// one book at a time: units, progress ring and suggestions follow the chosen book
+const BOOKS = [...new Set(UNITS.map((u) => u.book))];
+const bookUnits = () => UNITS.filter((u) => u.book === settings.book);
+const urlUnit = UNITS.find((u) => u.id === new URLSearchParams(location.search).get('unit'));
+if (urlUnit) {
+  settings.book = urlUnit.book;
+  settings.units = [urlUnit.id];
+}
+if (!BOOKS.includes(settings.book)) {
+  const first = UNITS.find((u) => settings.units.includes(u.id));
+  settings.book = first ? first.book : BOOKS[0];
+}
+const keepBookUnits = () => {
+  settings.units = settings.units.filter((id) => bookUnits().some((u) => u.id === id));
+  if (!settings.units.length) settings.units = [bookUnits()[0].id];
+};
+keepBookUnits();
 
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const motionOn = () => settings.motion !== false && !reducedMotion.matches;
@@ -225,7 +240,7 @@ const badgeLabel = (id) => {
   if (id.startsWith('words-')) return id.slice(6) + ' words';
   if (id.startsWith('unit-')) {
     const u = UNITS.find((x) => x.id === id.slice(5));
-    return (u ? u.short : 'Unit') + ' complete';
+    return (u ? u.book + ' ' + u.short : 'Unit') + ' complete';
   }
   return id;
 };
@@ -312,7 +327,7 @@ const renderWeek = () => {
 const renderIdea = () => {
   const idea = $('#idea');
   let best = null;
-  UNITS.forEach((u) => {
+  bookUnits().forEach((u) => {
     const s = stats(cardsFor([u.id], settings.mode));
     if (s.ready && (!best || s.ready > best.ready)) best = { unit: u, ready: s.ready };
   });
@@ -346,7 +361,8 @@ const renderHome = () => {
   $('#home-xp').hidden = !state.xp;
   $('#home-xp-value').textContent = state.xp + ' XP';
 
-  $('#continue-eyebrow').textContent = started ? 'Continue' : 'Start here';
+  // with several books the card names the book, which is too long next to 'Continue'
+  $('#continue-eyebrow').textContent = BOOKS.length > 1 ? settings.book : started ? 'Continue' : 'Start here';
   $('#continue-units').textContent = unitsLabel(settings.units);
   $('#continue-mode').textContent = MODES[settings.mode].dir;
   $('#continue-bar').replaceChildren(...bar(s));
@@ -354,13 +370,14 @@ const renderHome = () => {
     ? s.mastered + ' / ' + s.total + ' learned' + (s.ready ? ' · ' + s.ready + ' ready' : '')
     : plural(s.total, 'new word');
 
-  const learned = totalLearned();
+  const learned = countLearned(bookUnits());
+  const bookTotal = countWords(bookUnits());
   const ring = $('#ring-value');
   const circumference = 2 * Math.PI * 29;
   ring.style.display = learned ? '' : 'none';
-  ring.setAttribute('stroke-dasharray', (circumference * learned) / TOTAL_WORDS + ' ' + circumference);
+  ring.setAttribute('stroke-dasharray', (circumference * learned) / bookTotal + ' ' + circumference);
   $('#total-learned').textContent = plural(learned, 'word') + ' learned';
-  $('#total-words').textContent = 'of ' + TOTAL_WORDS + ' in MORE! 1';
+  $('#total-words').textContent = 'of ' + bookTotal + ' in ' + settings.book;
 
   renderWeek();
   $('#home-level').hidden = !state.xp;
@@ -374,12 +391,13 @@ const renderHome = () => {
 
 // --- setup screen ----------------------------------------------------------
 const renderSetup = () => {
+  document.querySelectorAll('input[name=book]').forEach((i) => (i.checked = i.value === settings.book));
   document.querySelectorAll('input[name=mode]').forEach((i) => (i.checked = i.value === settings.mode));
   $('#typing').checked = settings.typing;
   $('#motion').checked = settings.motion !== false;
   const list = $('#units');
   list.replaceChildren();
-  UNITS.forEach((u) => {
+  bookUnits().forEach((u) => {
     const s = stats(cardsFor([u.id], settings.mode));
     if (!s.total) return;
     list.append(
@@ -422,12 +440,15 @@ const updateStart = () => {
   saveSettings();
 };
 
+document.querySelectorAll('input[name=book]').forEach((i) =>
+  i.addEventListener('change', () => { settings.book = i.value; keepBookUnits(); renderSetup(); }),
+);
 document.querySelectorAll('input[name=mode]').forEach((i) =>
   i.addEventListener('change', () => { settings.mode = i.value; renderSetup(); }),
 );
 $('#typing').addEventListener('change', (e) => { settings.typing = e.target.checked; updateStart(); });
 $('#motion').addEventListener('change', (e) => { settings.motion = e.target.checked; applyMotion(); saveSettings(); });
-$('#all').addEventListener('click', () => { settings.units = UNITS.map((u) => u.id); renderSetup(); });
+$('#all').addEventListener('click', () => { settings.units = bookUnits().map((u) => u.id); renderSetup(); });
 $('#none').addEventListener('click', () => { settings.units = []; renderSetup(); });
 $('#reset').addEventListener('click', () => {
   if (!confirm('Delete all saved progress on this device?')) return;

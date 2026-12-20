@@ -1,0 +1,353 @@
+{
+  "name": "More! 2 - UNIT 13",
+  "words": [
+    {
+      "de": "Küste",
+      "en": "coast",
+      "example": "It’s nice and dry at the coast.",
+      "example_de": "An der Küste ist es schön und trocken."
+    },
+    {
+      "de": "andauern; weitergehen",
+      "en": "to continue",
+      "example": "The rain will continue until tomorrow.",
+      "example_de": "Der Regen wird bis morgen andauern."
+    },
+    {
+      "de": "kühl",
+      "en": "cool",
+      "example": "It’s warm during the day, but quite cool at night.",
+      "example_de": "Tagsüber ist es warm, aber in der Nacht ziemlich kühl."
+    },
+    {
+      "de": "Grad (°)",
+      "en": "degree",
+      "example": "It will be 104 degrees Fahrenheit in San Diego.",
+      "example_de": "In San Diego wird es 104 Grad Fahrenheit haben."
+    },
+    {
+      "de": "trocken",
+      "en": "dry",
+      "example": "We had very dry weather for our holidays last year.",
+      "example_de": "Wir hatten letztes Jahr in unserem Urlaub sehr trockenes Wetter."
+    },
+    {
+      "de": "Formel",
+      "en": "formula",
+      "example": "The formula is C = (F-32) : 1.8.",
+      "example_de": "Die Formel lautet C = (F-32) : 1,8."
+    },
+    {
+      "de": "ausweichen, Platz machen",
+      "en": "to give way",
+      "example": "Rain in the morning will give way to sun later on.",
+      "example_de": "Der Regen am Vormittag wird später der Sonne Platz machen."
+    },
+    {
+      "de": "Skala; Maßstab",
+      "en": "scale",
+      "example": "On a scale from 1 to 10: How good was your day?",
+      "example_de": "Auf einer Skala von 1 bis 10: Wie gut war dein Tag?"
+    },
+    {
+      "de": "Sonnenschein",
+      "en": "sunshine",
+      "example": "There will be lots of sunshine tomorrow. Perfect weather for a picnic.",
+      "example_de": "Morgen wird es viel Sonnenschein geben. Perfektes Wetter für ein Picknick."
+    },
+    {
+      "de": "Temperatur",
+      "en": "temperature",
+      "example": "The highest temperature ever recorded in the USA was 134°F.",
+      "example_de": "Die höchste jemals in den USA aufgezeichnete Temperatur war 134 °F."
+    },
+    {
+      "de": "aufheitern",
+      "en": "to clear up",
+      "example": "The bad weather will clear up by this evening.",
+      "example_de": "Das schlechte Wetter wird bis heute Abend aufheitern."
+    },
+    {
+      "de": "Nebel",
+      "en": "fog",
+      "example": "Heavy fog in the South will clear up later.",
+      "example_de": "Der dichte Nebel im Süden wird sich später auflösen."
+    },
+    {
+      "de": "Vorhersage",
+      "en": "forecast",
+      "example": "The forecast is very good for tomorrow.",
+      "example_de": "Die Vorhersage für morgen ist sehr gut."
+    },
+    {
+      "de": "Hoffnung",
+      "en": "hope",
+      "example": "Don’t give up. There’s still hope!",
+      "example_de": "Gib nicht auf. Es gibt noch Hoffnung!"
+    },
+    {
+      "de": "Aussicht, Ausblick",
+      "en": "outlook",
+      "example": "The outlook for the weekend is warm and sunny.",
+      "example_de": "Die Aussicht für das Wochenende ist warm und sonnig."
+    },
+    {
+      "de": "Small Talk, Plauderei",
+      "en": "small talk",
+      "example": "There’s lots of small talk about the weather.",
+      "example_de": "Es gibt viel Small Talk über das Wetter."
+    },
+    {
+      "de": "dicht; dick",
+      "en": "thick",
+      "example": "Watch out! There’s thick fog here.",
+      "example_de": "Pass auf! Hier ist dichter Nebel."
+    },
+    {
+      "de": "in Richtung, auf ... zu",
+      "en": "towards",
+      "example": "It will be sunny towards the end of the week.",
+      "example_de": "Gegen Ende der Woche wird es sonnig."
+    },
+    {
+      "de": "Einen schönen Tag noch!",
+      "en": "Have a nice day!",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "sich versichern, darauf achten",
+      "en": "to make sure",
+      "example": "Make sure you take your umbrella! It’s raining.",
+      "example_de": "Achte darauf, dass du deinen Regenschirm mitnimmst! Es regnet."
+    },
+    {
+      "de": "(an-)steigen",
+      "en": "to rise",
+      "example": "The temperatures will rise to 20°C.",
+      "example_de": "Die Temperaturen werden auf 20 °C steigen."
+    },
+    {
+      "de": "Axt",
+      "en": "axe",
+      "example": "The old man put down his axe.",
+      "example_de": "Der alte Mann legte seine Axt nieder."
+    },
+    {
+      "de": "hell",
+      "en": "bright",
+      "example": "There was a bright flash of light.",
+      "example_de": "Da war ein heller Lichtblitz."
+    },
+    {
+      "de": "Lichtblitz",
+      "en": "flash of light",
+      "example": "Suddenly, there was a flash of light in the sky.",
+      "example_de": "Plötzlich war da ein Lichtblitz am Himmel."
+    },
+    {
+      "de": "scheinen",
+      "en": "to shine",
+      "example": "I’ll shine my light all over the world.",
+      "example_de": "Ich werde mein Licht über die ganze Welt scheinen lassen."
+    },
+    {
+      "de": "durchschnittlich",
+      "en": "average",
+      "example": "The average rainfall in Death Valley is 2 inches.",
+      "example_de": "Der durchschnittliche Niederschlag im Death Valley beträgt 2 Zoll."
+    },
+    {
+      "de": "unter(-halb); unten",
+      "en": "below",
+      "example": "The temperature will be below 0°C tomorrow.",
+      "example_de": "Die Temperatur wird morgen unter 0 °C liegen."
+    },
+    {
+      "de": "im Allgemeinen",
+      "en": "generally",
+      "example": "Death Valley is generally sunny, dry and clear.",
+      "example_de": "Im Death Valley ist es im Allgemeinen sonnig, trocken und klar."
+    },
+    {
+      "de": "Zoll",
+      "en": "inch (pl inches)",
+      "example": "One inch is 2.54 centimetres.",
+      "example_de": "Ein Zoll sind 2,54 Zentimeter."
+    },
+    {
+      "de": "mild",
+      "en": "mild",
+      "example": "In Death Valley, the winters are mild.",
+      "example_de": "Im Death Valley sind die Winter mild."
+    },
+    {
+      "de": "Meile (= 1,6 Kilometer)",
+      "en": "mile",
+      "example": "Seathwaite is one mile away from Seatoller.",
+      "example_de": "Seathwaite ist eine Meile von Seatoller entfernt."
+    },
+    {
+      "de": "Niederschlag",
+      "en": "rainfall",
+      "example": "The average rainfall each year is 120 inches.",
+      "example_de": "Der durchschnittliche Niederschlag pro Jahr beträgt 120 Zoll."
+    },
+    {
+      "de": "aufzeichnen",
+      "en": "to record",
+      "example": "It was the lowest temperature ever recorded.",
+      "example_de": "Es war die niedrigste jemals aufgezeichnete Temperatur."
+    },
+    {
+      "de": "Meeresspiegel",
+      "en": "sea level",
+      "example": "Death Valley is 282 feet below sea level.",
+      "example_de": "Das Death Valley liegt 282 Fuß unter dem Meeresspiegel."
+    },
+    {
+      "de": "das ganze Jahr (über)",
+      "en": "throughout the year",
+      "example": "It’s usually sunny throughout the year.",
+      "example_de": "Normalerweise ist es das ganze Jahr über sonnig."
+    },
+    {
+      "de": "westlich",
+      "en": "western",
+      "example": "Death Valley is the lowest point in the western world.",
+      "example_de": "Das Death Valley ist der tiefste Punkt der westlichen Welt."
+    },
+    {
+      "de": "nass",
+      "en": "wet",
+      "example": "All my clothes are wet because of the rain.",
+      "example_de": "Meine ganze Kleidung ist wegen des Regens nass."
+    },
+    {
+      "de": "starker Regen",
+      "en": "heavy rain",
+      "example": "It got colder and then the heavy rain came.",
+      "example_de": "Es wurde kälter und dann kam der starke Regen."
+    },
+    {
+      "de": "(Sonnen-)Bräune",
+      "en": "tan",
+      "example": "Where did you go on holiday? You have a great tan.",
+      "example_de": "Wo warst du auf Urlaub? Du hast eine tolle Bräune."
+    },
+    {
+      "de": "Fernglas",
+      "en": "binoculars",
+      "example": "I can watch birds from far away with my binoculars.",
+      "example_de": "Mit meinem Fernglas kann ich Vögel aus der Ferne beobachten."
+    },
+    {
+      "de": "Karriere",
+      "en": "career",
+      "example": "She started her career as a meteorologist in 2015.",
+      "example_de": "Sie begann ihre Karriere als Meteorologin im Jahr 2015."
+    },
+    {
+      "de": "(Geld) verdienen",
+      "en": "to earn",
+      "example": "Most people don’t earn money with their hobby.",
+      "example_de": "Die meisten Leute verdienen mit ihrem Hobby kein Geld."
+    },
+    {
+      "de": "für etw. schwärmen",
+      "en": "to be mad about sth.",
+      "example": "My dad’s mad about birdwatching.",
+      "example_de": "Mein Papa schwärmt für Vogelbeobachtung."
+    },
+    {
+      "de": "heiß",
+      "en": "hot",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "kalt",
+      "en": "cold",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Norden",
+      "en": "North",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Westen",
+      "en": "West",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Osten",
+      "en": "East",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Süden",
+      "en": "South",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "neblig",
+      "en": "foggy",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "verschneit",
+      "en": "snowy",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "bewölkt",
+      "en": "cloudy",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Gewitter",
+      "en": "thunderstorm",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "windig",
+      "en": "windy",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "regnerisch",
+      "en": "rainy",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "sonnig",
+      "en": "sunny",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Wettermoderator/Wettermoderatorin",
+      "en": "weather presenter",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Meteorologe/Meteorologin",
+      "en": "meteorologist",
+      "example": "",
+      "example_de": ""
+    }
+  ]
+}

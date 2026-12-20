@@ -1,0 +1,341 @@
+{
+  "name": "More! 2 - UNIT 9",
+  "words": [
+    {
+      "de": "Stück; Scheibe",
+      "en": "slice",
+      "example": "Can I have a slice of your pizza?",
+      "example_de": "Kann ich ein Stück von deiner Pizza haben?"
+    },
+    {
+      "de": "Schauspieler, Schauspielerin",
+      "en": "actor, actress",
+      "example": "I want to be an actor, but I need the money.",
+      "example_de": "Ich will Schauspieler werden, aber ich brauche das Geld."
+    },
+    {
+      "de": "Hauptgang, Hauptspeise",
+      "en": "main course",
+      "example": "Here comes the main course.",
+      "example_de": "Hier kommt die Hauptspeise."
+    },
+    {
+      "de": "einschenken, schütten",
+      "en": "to pour",
+      "example": "Let me pour it for you.",
+      "example_de": "Lass mich es dir einschenken."
+    },
+    {
+      "de": "Suppe",
+      "en": "soup",
+      "example": "One tomato soup for you and the onion soup for your husband.",
+      "example_de": "Eine Tomatensuppe für Sie und die Zwiebelsuppe für Ihren Mann."
+    },
+    {
+      "de": "Vorspeise",
+      "en": "starter",
+      "example": "The restaurant serves a delicious soup as a starter.",
+      "example_de": "Das Restaurant serviert eine köstliche Suppe als Vorspeise."
+    },
+    {
+      "de": "sofort",
+      "en": "straightaway",
+      "example": "I’ll bring the soup straightaway.",
+      "example_de": "Ich bringe die Suppe sofort."
+    },
+    {
+      "de": "vollständig",
+      "en": "completely",
+      "example": "The restaurant is completely dark.",
+      "example_de": "Das Restaurant ist vollständig dunkel."
+    },
+    {
+      "de": "Kran",
+      "en": "crane",
+      "example": "A crane holds a large platform more than 50 m above the ground.",
+      "example_de": "Ein Kran hält eine große Plattform mehr als 50 m über dem Boden."
+    },
+    {
+      "de": "fallen (lassen)",
+      "en": "to drop",
+      "example": "You shouldn’t drop your phone on the ground.",
+      "example_de": "Du solltest dein Handy nicht auf den Boden fallen lassen."
+    },
+    {
+      "de": "unterhalten",
+      "en": "to entertain",
+      "example": "The robots dance to entertain the guests.",
+      "example_de": "Die Roboter tanzen, um die Gäste zu unterhalten."
+    },
+    {
+      "de": "Brille",
+      "en": "glasses (pl)",
+      "example": "The waiter wears special glasses so that he can see in the dark.",
+      "example_de": "Der Kellner trägt eine spezielle Brille, damit er im Dunkeln sehen kann."
+    },
+    {
+      "de": "Plattform",
+      "en": "platform",
+      "example": "There’s a restaurant on a platform in the sky.",
+      "example_de": "Es gibt ein Restaurant auf einer Plattform am Himmel."
+    },
+    {
+      "de": "servieren",
+      "en": "to serve",
+      "example": "The waiters serve the food.",
+      "example_de": "Die Kellner servieren das Essen."
+    },
+    {
+      "de": "einige, mehrere",
+      "en": "several",
+      "example": "There are several restaurants in my town.",
+      "example_de": "In meiner Stadt gibt es mehrere Restaurants."
+    },
+    {
+      "de": "Eintopf",
+      "en": "stew",
+      "example": "Can I have the cabbage stew, please?",
+      "example_de": "Kann ich bitte den Krauteintopf haben?"
+    },
+    {
+      "de": "Kühlschrank",
+      "en": "fridge",
+      "example": "There’s nothing in the fridge. Let’s go to the supermarket.",
+      "example_de": "Im Kühlschrank ist nichts. Lass uns in den Supermarkt gehen."
+    },
+    {
+      "de": "sich beschweren",
+      "en": "to complain",
+      "example": "They complain about their food.",
+      "example_de": "Sie beschweren sich über ihr Essen."
+    },
+    {
+      "de": "Konsument/Konsumentin",
+      "en": "consumer",
+      "example": "A consumer is someone who buys something.",
+      "example_de": "Ein Konsument ist jemand, der etwas kauft."
+    },
+    {
+      "de": "Lieferung",
+      "en": "delivery",
+      "example": "I’m waiting for my pizza delivery.",
+      "example_de": "Ich warte auf meine Pizzalieferung."
+    },
+    {
+      "de": "herunterladen",
+      "en": "to download",
+      "example": "I downloaded the new Dua Lipa album.",
+      "example_de": "Ich habe das neue Album von Dua Lipa heruntergeladen."
+    },
+    {
+      "de": "Rückerstattung",
+      "en": "refund",
+      "example": "My phone stopped working. I want a refund.",
+      "example_de": "Mein Handy funktioniert nicht mehr. Ich möchte eine Rückerstattung."
+    },
+    {
+      "de": "sicher, gewiss",
+      "en": "certain",
+      "example": "Are you certain?",
+      "example_de": "Bist du sicher?"
+    },
+    {
+      "de": "seine Meinung ändern",
+      "en": "to change one’s mind",
+      "example": "I changed my mind. I want pizza after all.",
+      "example_de": "Ich habe meine Meinung geändert. Ich will doch Pizza."
+    },
+    {
+      "de": "Turnhalle; Fitnesscenter",
+      "en": "gym",
+      "example": "Leo goes to the gym.",
+      "example_de": "Leo geht ins Fitnesscenter."
+    },
+    {
+      "de": "verpassen",
+      "en": "to miss",
+      "example": "Hurry up, I don’t want to miss the bus.",
+      "example_de": "Beeil dich, ich will den Bus nicht verpassen."
+    },
+    {
+      "de": "Weintrauben",
+      "en": "grapes",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Pflaumen, Zwetschken",
+      "en": "plums",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Pfirsiche",
+      "en": "peaches",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Erdbeeren",
+      "en": "strawberries",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Kürbiskuchen",
+      "en": "pumpkin pie",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Milchreis",
+      "en": "rice pudding",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Lamm, Lammfleisch",
+      "en": "lamb",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Schokoladeneis",
+      "en": "chocolate ice cream",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Tomate",
+      "en": "tomato (pl tomatoes)",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Kohl, Kraut",
+      "en": "cabbage",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Würstchen",
+      "en": "sausages",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Truthahn",
+      "en": "turkey",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Rindfleisch",
+      "en": "beef",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Schinken",
+      "en": "ham",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Paprika",
+      "en": "peppers",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Birnen",
+      "en": "pears",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Zwiebeln",
+      "en": "onions",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Huhn",
+      "en": "chicken",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Pilze",
+      "en": "mushrooms",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Oliven",
+      "en": "olives",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Apfelsaft",
+      "en": "apple juice",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Mineralwasser",
+      "en": "mineral water",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Käsekuchen",
+      "en": "cheesecake",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Kartoffel",
+      "en": "potato (pl potatoes)",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Pfannkuchen, Palatschinken",
+      "en": "pancakes",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Koch/Köchin",
+      "en": "chef",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Rezept",
+      "en": "recipe",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "bestellen",
+      "en": "to order",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Kellner",
+      "en": "waiter",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Speisekarte",
+      "en": "menu",
+      "example": "",
+      "example_de": ""
+    }
+  ]
+}
