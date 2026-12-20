@@ -23,6 +23,8 @@ Help your child or yourself to learn the vocabulary from this book quickly!
 
 * **Printable worksheets (PDF):** the German example sentences of a unit with space to write the English translation, plus a solutions sheet in the same layout.
 * **Online vocabulary trainer:** flashcards or typing, Deutsch → English, English → Deutsch or whole sentences, with spaced repetition and pronunciation. Progress is stored in the browser (localStorage), no account needed.
+  The start page is made for children: one button continues where they left off, with a friendly companion ("Pip"), immediate feedback, XP, levels, badges and a learning week. Nothing is lost by taking a break, and animations can be switched off.
+* **For parents and teachers:** worksheets and flashcard files on their own page (`parents.html`).
 * **Word list:** all units as tables, searchable, with the option to hide one language and tap a row to reveal it.
 * **Files for flashcard apps** (see below).
 
@@ -110,7 +112,9 @@ npm run build   # writes everything to dist/
 * `config/webpack.prod.js` – list of units and output formats
 * `config/toCSV.js`, `toTXT.js`, `wordim.js`, `plainFlashCards.js` – flashcard app formats
 * `config/toPDF.js` – worksheets and solutions (pdfkit)
-* `config/indexPage.js`, `trainerPage.js`, `vocabPage.js`, `pageStyle.js` – the web pages
+* `config/trainerPage.js` (markup, styles) and `trainerApp.js` (browser script) – the trainer; emitted as `index.html` (home) and `trainer.html` (unit selection)
+* `config/indexPage.js` – the parents page with all downloads (`parents.html`); `vocabPage.js` – the word list
+* `config/pageStyle.js` – colours, fonts, buttons, navigation and the companion shared by all pages (fonts are self-hosted from `@fontsource`)
 
 On every push to `main`, the GitHub Actions workflow `.github/workflows/pages.yml` builds the project and deploys `dist/` to GitHub Pages. PDFs and HTML pages are not committed. The files in `dist/` in the repository are the old, original exports (units 1–10); the current files are the ones on the website.
 

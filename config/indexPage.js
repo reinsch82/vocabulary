@@ -1,7 +1,7 @@
 /* global module, require */
 const fs = require('fs');
 const path = require('path');
-const { baseStyle, footer } = require('./pageStyle');
+const { baseStyle, footer, nav } = require('./pageStyle');
 const { trainerPage } = require('./trainerPage');
 const { vocabPage } = require('./vocabPage');
 
@@ -20,7 +20,8 @@ const apps = [
   ['Smart Repetition / memorycard', 'https://play.google.com/store/apps/details?id=com.kuraeva.memorycard', 'Android'],
 ];
 
-const indexPage = (units, versions) => {
+// worksheets and flashcard files, for parents and teachers
+const parentsPage = (units, versions) => {
   const pdfs = versions.filter((v) => v.extension === 'pdf');
   const others = versions.filter((v) => v.extension !== 'pdf');
   const href = (version, file) => `${version.name}/${file}.${version.extension}`;
@@ -36,11 +37,11 @@ const indexPage = (units, versions) => {
         <p class="meta">${data.words.length - phrases} words · ${phrases} phrase${phrases === 1 ? '' : 's'}</p>
         <div class="pdfs">
           ${pdfs
-            .map((v, i) => `<a class="btn${i ? ' secondary' : ''}" href="${href(v, file)}" target="_blank" rel="noopener">${escape(v.label)}</a>`)
+            .map((v, i) => `<a class="btn small${i ? ' secondary' : ''}" href="${href(v, file)}" target="_blank" rel="noopener">${escape(v.label)}</a>`)
             .join('\n          ')}
         </div>
-        <a class="btn secondary practice" href="trainer.html?unit=${file}">Practice online</a>
-        <a class="btn secondary practice" href="vocabulary.html#${file}">Word list</a>
+        <a class="btn small secondary practice" href="trainer.html?unit=${file}">Practice online</a>
+        <a class="btn small secondary practice" href="vocabulary.html#${file}">Word list</a>
         <p class="apps-label">Flashcard apps</p>
         <ul class="apps">
           ${others
@@ -56,11 +57,11 @@ const indexPage = (units, versions) => {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MORE! 1 Vocabulary</title>
+<title>MORE! 1 Vocabulary – for parents</title>
 <meta name="description" content="English - German vocabulary from the book MORE! 1: printable worksheets and flashcard files for every unit.">
 <style>
 ${baseStyle}
-  main { max-width: 1080px; margin: 0 auto; padding: 40px 16px 64px; }
+  main { max-width: 1080px; margin: 0 auto; padding: 32px 16px 64px; }
   header h1 { margin: 0 0 4px; font-size: 2rem; letter-spacing: -0.01em; }
   header p { margin: 0; color: var(--muted); }
   .book { margin-top: 12px; font-size: 0.875rem; color: var(--muted); }
@@ -69,14 +70,14 @@ ${baseStyle}
     grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
   }
   .card {
-    background: var(--surface); border: 1px solid var(--border);
-    border-radius: 12px; padding: 20px;
+    background: var(--surface); border: 2px solid var(--border);
+    border-radius: 20px; padding: 20px;
   }
-  .card h2 { margin: 0; font-size: 1.125rem; }
+  .card h2 { margin: 0; font-size: 1.25rem; }
   .meta { margin: 2px 0 16px; color: var(--muted); font-size: 0.875rem; }
   .pdfs { display: flex; gap: 8px; flex-wrap: wrap; }
   .pdfs .btn { flex: 1 1 auto; }
-  .practice { margin-top: 8px; display: block; }
+  .practice { margin-top: 8px; display: flex; }
   .hero-cta { margin-top: 20px; display: flex; gap: 8px; flex-wrap: wrap; }
   .apps-label {
     margin: 20px 0 6px; font-size: 0.75rem; text-transform: uppercase;
@@ -89,11 +90,11 @@ ${baseStyle}
   @media print { .apps, .apps-label, .practice, .hero-cta, section { display: none; } }
 </style>
 </head>
-<body>
+<body class="has-nav">
 <main>
   <header>
-    <h1>MORE! 1 Vocabulary</h1>
-    <p>English – German vocabulary by unit: printable worksheets and files for flashcard apps.</p>
+    <h1>For parents and teachers</h1>
+    <p>MORE! 1 vocabulary, English – German, by unit: printable worksheets and files for flashcard apps.</p>
     <p class="book">Book: MORE! Workbook 1 · ISBN 978-3-7114-0001-7 · Helbling Verlagsgesellschaft mbH</p>
     <div class="hero-cta">
       <a class="btn" href="trainer.html">Open the vocabulary trainer</a>
@@ -120,6 +121,7 @@ ${cards}
 
 ${footer}
 </main>
+${nav('parents')}
 </body>
 </html>
 `;
@@ -137,8 +139,10 @@ class IndexPagePlugin {
       compilation.hooks.processAssets.tap(
         { name: 'IndexPagePlugin', stage: compiler.webpack.Compilation.PROCESS_ASSETS_STAGE_ADDITIONAL },
         () => {
-          compilation.emitAsset('index.html', new RawSource(indexPage(this.units, this.versions)));
-          compilation.emitAsset('trainer.html', new RawSource(trainerPage(this.units)));
+          // index.html and trainer.html are the same app, opened on a different screen
+          compilation.emitAsset('index.html', new RawSource(trainerPage(this.units, 'home')));
+          compilation.emitAsset('trainer.html', new RawSource(trainerPage(this.units, 'setup')));
+          compilation.emitAsset('parents.html', new RawSource(parentsPage(this.units, this.versions)));
           compilation.emitAsset('vocabulary.html', new RawSource(vocabPage(this.units)));
         },
       );

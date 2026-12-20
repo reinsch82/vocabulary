@@ -1,7 +1,7 @@
 /* global module, require */
 const fs = require('fs');
 const path = require('path');
-const { baseStyle, footer } = require('./pageStyle');
+const { baseStyle, footer, nav } = require('./pageStyle');
 
 const escape = (str) =>
   String(str).replace(
@@ -121,7 +121,7 @@ ${unit.words
 ${baseStyle}
   main { max-width: 1080px; margin: 0 auto; padding: 24px 16px 64px; }
   .top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
-  h1 { margin: 0; font-size: 1.5rem; }
+  h1 { margin: 0; font-size: 1.75rem; }
   .muted { color: var(--muted); font-size: 0.875rem; }
   .tools {
     position: sticky; top: 0; z-index: 1; background: var(--bg);
@@ -129,24 +129,25 @@ ${baseStyle}
     padding: 12px 0; margin-top: 12px; border-bottom: 1px solid var(--border);
   }
   .tools input[type=search], .tools select {
-    font: inherit; padding: 8px 10px; border-radius: 8px;
-    border: 1px solid var(--border); background: var(--surface); color: var(--text);
+    font: inherit; min-height: 44px; padding: 8px 12px; border-radius: 12px;
+    border: 2px solid var(--border); background: var(--surface); color: var(--text);
   }
   .tools input[type=search] { flex: 1 1 220px; min-width: 0; }
   .tools label { display: flex; gap: 6px; align-items: center; font-size: 0.875rem; }
-  .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--surface); }
-  .seg label { position: relative; padding: 7px 12px; cursor: pointer; font-size: 0.875rem; }
+  .seg { display: inline-flex; border: 2px solid var(--border); border-radius: 12px; overflow: hidden; background: var(--surface); }
+  .seg label { position: relative; min-height: 40px; padding: 8px 12px; cursor: pointer; font-size: 0.9375rem; }
   .seg label + label { border-left: 1px solid var(--border); }
   .seg input { position: absolute; opacity: 0; pointer-events: none; }
   .seg label:has(input:checked) { background: var(--accent); color: var(--accent-text); font-weight: 600; }
   .seg label:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: -2px; }
   #tap-hint { flex-basis: 100%; margin: 0; }
   #count { margin-left: auto; }
-  h2 { font-size: 1.125rem; margin: 32px 0 8px; }
+  h2 { font-size: 1.375rem; margin: 32px 0 8px; }
   section.unit { scroll-margin-top: 140px; } /* keep the heading clear of the sticky toolbar */
-  table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+  table { width: 100%; border-collapse: separate; background: var(--surface); border: 2px solid var(--border); border-radius: 16px; overflow: hidden; border-spacing: 0; }
   th { text-align: left; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); padding: 10px 12px; border-bottom: 1px solid var(--border); }
   td { padding: 8px 12px; border-top: 1px solid var(--border); vertical-align: top; white-space: pre-line; }
+  tbody tr:first-child td { border-top: 0; }
   td.word { font-weight: 600; }
   td.ex { color: var(--muted); font-style: italic; }
   th:nth-child(1), th:nth-child(2) { width: 22%; }
@@ -181,11 +182,10 @@ ${baseStyle}
   }
 </style>
 </head>
-<body>
+<body class="has-nav">
 <main>
   <div class="top">
     <h1>MORE! 1 Word List</h1>
-    <a href="./" class="muted">← All downloads</a>
   </div>
 
   <div class="tools">
@@ -206,6 +206,7 @@ ${sections}
   <p class="muted" id="empty" hidden>Nothing found.</p>
 ${footer}
 </main>
+${nav('words')}
 <script>${script}</script>
 </body>
 </html>

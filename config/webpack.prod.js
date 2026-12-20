@@ -7,6 +7,7 @@ const { toCSV } = require('./toCSV');
 const { toTXT } = require('./toTXT');
 const { toPDF } = require('./toPDF');
 const { IndexPagePlugin } = require('./indexPage');
+const { fontPatterns } = require('./pageStyle');
 
 const units = [
   'more1-unit01',
@@ -71,7 +72,7 @@ const versions = [
   },
 ];
 
-const patterns = [];
+const patterns = [...fontPatterns];
 units.forEach((file) => {
   versions.forEach((version) => {
     patterns.push({
