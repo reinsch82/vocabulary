@@ -41,8 +41,9 @@ const units = [
   'more2-unit13',
   'more2-unit14',
   'more2-unit15',
-  // MORE! 3 (unit 2 is not digitised yet)
+  // MORE! 3
   'more3-unit01',
+  'more3-unit02',
   'more3-unit03',
   'more3-unit04',
   'more3-unit05',

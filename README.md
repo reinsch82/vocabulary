@@ -15,7 +15,7 @@ Book info:
 
 ## About The Project
 
-English - German vocabulary from the books "MORE! 1", "MORE! 2" and "MORE! 3", sorted by unit (units 1–15 of workbooks 1 and 2; units 1 and 3–14 of workbook 3), including the picture word files, with an example sentence and its German translation for many entries.
+English - German vocabulary from the books "MORE! 1", "MORE! 2" and "MORE! 3", sorted by unit (units 1–15 of workbooks 1 and 2; units 1–14 of workbook 3), including the picture word files, with an example sentence and its German translation for many entries.
 
 Help your child or yourself to learn the vocabulary from this book quickly!
 

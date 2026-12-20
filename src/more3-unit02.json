@@ -1,0 +1,257 @@
+{
+  "name": "More! 3 - UNIT 2",
+  "words": [
+    {
+      "de": "Zufall",
+      "en": "coincidence",
+      "example": "What a coincidence!",
+      "example_de": "Was für ein Zufall!"
+    },
+    {
+      "de": "verheiratet",
+      "en": "married",
+      "example": "When they got married, his wife changed her name.",
+      "example_de": "Als sie heirateten, änderte seine Frau ihren Namen."
+    },
+    {
+      "de": "ähnlich",
+      "en": "similar",
+      "example": "They both like similar clothes.",
+      "example_de": "Sie mögen beide ähnliche Kleidung."
+    },
+    {
+      "de": "zurückgeben; zurückkehren",
+      "en": "to return",
+      "example": "Please return the balloon to the following address.",
+      "example_de": "Bitte gib den Ballon an die folgende Adresse zurück."
+    },
+    {
+      "de": "Was für ein/e …!",
+      "en": "What a …!",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Autor/Autorin",
+      "en": "author",
+      "example": "This author wrote a lot of novels.",
+      "example_de": "Dieser Autor hat viele Romane geschrieben."
+    },
+    {
+      "de": "Mitglied",
+      "en": "member",
+      "example": "A member of the crew remembered the famous ship.",
+      "example_de": "Ein Mitglied der Besatzung erinnerte sich an das berühmte Schiff."
+    },
+    {
+      "de": "Passagier/Passagierin",
+      "en": "passenger",
+      "example": "Of the 2,200 passengers, only 705 survived.",
+      "example_de": "Von den 2.200 Passagieren überlebten nur 705."
+    },
+    {
+      "de": "sinken",
+      "en": "to sink",
+      "example": "When the ship sank, most of its 2,500 passengers died.",
+      "example_de": "Als das Schiff sank, starben die meisten seiner 2.500 Passagiere."
+    },
+    {
+      "de": "überleben",
+      "en": "to survive",
+      "example": "Most people didn’t survive.",
+      "example_de": "Die meisten Menschen überlebten nicht."
+    },
+    {
+      "de": "unvorsichtig, leichtsinnig",
+      "en": "careless",
+      "example": "I’ve lost my phone because I was careless.",
+      "example_de": "Ich habe mein Handy verloren, weil ich unvorsichtig war."
+    },
+    {
+      "de": "Handtasche",
+      "en": "handbag",
+      "example": "She put the phone in her handbag.",
+      "example_de": "Sie steckte das Handy in ihre Handtasche."
+    },
+    {
+      "de": "Entschuldigung., Verzeihen Sie bitte.",
+      "en": "I beg your pardon.",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "stehlen",
+      "en": "to steal",
+      "example": "The thief wanted to steal the woman’s money.",
+      "example_de": "Der Dieb wollte das Geld der Frau stehlen."
+    },
+    {
+      "de": "Dieb/Diebin",
+      "en": "thief (pl thieves)",
+      "example": "The thief was watching the two boys.",
+      "example_de": "Der Dieb beobachtete die zwei Buben."
+    },
+    {
+      "de": "Nordpol",
+      "en": "North Pole",
+      "example": "I want to travel to the North Pole one day.",
+      "example_de": "Ich will eines Tages zum Nordpol reisen."
+    },
+    {
+      "de": "Südpol",
+      "en": "South Pole",
+      "example": "An imaginary line connects the North and the South Pole.",
+      "example_de": "Eine gedachte Linie verbindet den Nord- und den Südpol."
+    },
+    {
+      "de": "furchtbar, schrecklich, scheußlich",
+      "en": "awful",
+      "example": "There is an awful smell.",
+      "example_de": "Es riecht scheußlich."
+    },
+    {
+      "de": "Eingang",
+      "en": "entrance",
+      "example": "They were all queuing up at the entrance.",
+      "example_de": "Sie stellten sich alle am Eingang an."
+    },
+    {
+      "de": "einreichen, abgeben",
+      "en": "to hand sth. in",
+      "example": "I’m sure someone found it and handed it in.",
+      "example_de": "Ich bin sicher, dass es jemand gefunden und abgegeben hat."
+    },
+    {
+      "de": "Warte(t)!",
+      "en": "Hold on!",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "jdn. in Ruhe lassen",
+      "en": "to leave sb. alone",
+      "example": "Lucas didn’t leave his sister alone.",
+      "example_de": "Lucas ließ seine Schwester nicht in Ruhe."
+    },
+    {
+      "de": "sich auf etw. freuen",
+      "en": "to look forward to sth.",
+      "example": "Lucas was very much looking forward to it.",
+      "example_de": "Lucas freute sich sehr darauf."
+    },
+    {
+      "de": "Warteschlange",
+      "en": "queue",
+      "example": "The queue was getting shorter and shorter.",
+      "example_de": "Die Warteschlange wurde immer kürzer."
+    },
+    {
+      "de": "sich anstellen",
+      "en": "to queue (up)",
+      "example": "They were all queuing up to get in the museum.",
+      "example_de": "Sie stellten sich alle an, um ins Museum zu kommen."
+    },
+    {
+      "de": "winken",
+      "en": "to wave",
+      "example": "Someone is waving at us from the front of the queue.",
+      "example_de": "Jemand winkt uns vom Anfang der Warteschlange zu."
+    },
+    {
+      "de": "Geburtsdatum",
+      "en": "date of birth",
+      "example": "We talked about our date of birth.",
+      "example_de": "Wir sprachen über unser Geburtsdatum."
+    },
+    {
+      "de": "Einen Augenblick (mal).",
+      "en": "Hang on a minute.",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "(ein Ziel) erreichen",
+      "en": "to achieve (a goal)",
+      "example": "Think of a time you were trying to achieve a goal.",
+      "example_de": "Denk an eine Zeit, in der du versucht hast, ein Ziel zu erreichen."
+    },
+    {
+      "de": "Lachen",
+      "en": "laugh",
+      "example": "I got no laugh for my jokes.",
+      "example_de": "Niemand lachte über meine Witze."
+    },
+    {
+      "de": "Geldschein",
+      "en": "note",
+      "example": "The £50 note was mine.",
+      "example_de": "Der 50-Pfund-Schein gehörte mir."
+    },
+    {
+      "de": "Prozent",
+      "en": "per cent",
+      "example": "50 per cent of the jokes weren’t even funny.",
+      "example_de": "50 Prozent der Witze waren nicht einmal lustig."
+    },
+    {
+      "de": "Rede, Ansprache",
+      "en": "speech",
+      "example": "I’m writing a motivational speech.",
+      "example_de": "Ich schreibe eine Motivationsrede."
+    },
+    {
+      "de": "Bühne",
+      "en": "stage",
+      "example": "I went to the front of the stage.",
+      "example_de": "Ich ging nach vorne an den Bühnenrand."
+    },
+    {
+      "de": "ausprobieren",
+      "en": "to try out",
+      "example": "Try out your jokes before you go on stage.",
+      "example_de": "Probier deine Witze aus, bevor du auf die Bühne gehst."
+    },
+    {
+      "de": "etw. kaufen",
+      "en": "to buy sth.",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "etw. trinken/essen",
+      "en": "to drink/eat sth.",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "Musik hören",
+      "en": "to listen to music",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "etw. ansehen",
+      "en": "to look at sth.",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "eine Sonnenbrille anprobieren",
+      "en": "to try on sunglasses",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "mit dem Handy telefonieren",
+      "en": "to talk on the mobile",
+      "example": "",
+      "example_de": ""
+    },
+    {
+      "de": "die Rechnung bezahlen",
+      "en": "to pay the bill",
+      "example": "",
+      "example_de": ""
+    }
+  ]
+}
