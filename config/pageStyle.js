@@ -76,6 +76,21 @@ const baseStyle = `${fontFaces}
     background: none; border: 0; min-height: 44px; padding: 0 8px; font: inherit; font-weight: 700;
     color: var(--link); cursor: pointer;
   }
+  /* class picker: one school year (= one book) at a time */
+  .classes { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); gap: 8px; margin: 8px 0 16px; }
+  .classes label {
+    position: relative; min-height: 64px; padding: 8px 4px; cursor: pointer; text-align: center;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+    border: 2px solid var(--border); border-radius: 16px; background: var(--surface);
+    box-shadow: 0 3px 0 var(--border);
+  }
+  .classes strong { font: 600 1.125rem var(--display); }
+  .classes span { font-size: 0.8125rem; color: var(--muted); }
+  .classes input { position: absolute; opacity: 0; pointer-events: none; }
+  .classes label:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); box-shadow: 0 3px 0 var(--accent); }
+  .classes label:has(input:checked) strong { color: var(--link); }
+  .classes label:has(input:focus-visible) { outline: 3px solid var(--accent-mid); outline-offset: 2px; }
+  .classes-label { margin: 12px 0 0; font-size: 0.8125rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
   .panel {
     background: var(--surface); border: 2px solid var(--border);
     border-radius: 24px; padding: 18px;
@@ -186,4 +201,22 @@ const footer = `
     German example sentences, worksheets and online trainer by Reinhold Degenfellner (<a href="https://github.com/reinsch82/vocabulary">reinsch82/vocabulary</a>).
   </footer>`;
 
-module.exports = { baseStyle, footer, nav, pip, icons, fontPatterns };
+// "more2-unit03" -> "MORE! 2"
+const bookName = (file) => {
+  const m = /^more(\d+)/.exec(file);
+  return m ? `MORE! ${m[1]}` : 'MORE!';
+};
+// "MORE! 2" -> "Class 2": the books follow the school years
+const className = (book) => book.replace(/^MORE! (\d+)$/, 'Class $1');
+// radio cards for choosing the class; nothing to choose with a single book
+const classSwitch = (books, name, label = true) =>
+  books.length > 1
+    ? `${label ? '<p class="classes-label" id="' + name + '-label">My class</p>' : ''}
+    <div class="classes" role="radiogroup" aria-label="My class">
+      ${books
+        .map((b) => `<label><input type="radio" name="${name}" value="${b}" data-book><strong>${className(b)}</strong><span>${b}</span></label>`)
+        .join('\n      ')}
+    </div>`
+    : '';
+
+module.exports = { baseStyle, footer, nav, pip, icons, fontPatterns, bookName, className, classSwitch };

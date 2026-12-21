@@ -184,6 +184,14 @@ if (urlUnit) {
   settings.book = urlUnit.book;
   settings.units = [urlUnit.id];
 }
+// the class is shared with the word list page
+const BOOK_KEY = 'more-class';
+try {
+  const chosen = localStorage.getItem(BOOK_KEY);
+  if (!urlUnit && BOOKS.includes(chosen)) settings.book = chosen;
+} catch (e) {
+  // ignore
+}
 if (!BOOKS.includes(settings.book)) {
   const first = UNITS.find((u) => settings.units.includes(u.id));
   settings.book = first ? first.book : BOOKS[0];
@@ -200,6 +208,11 @@ const applyMotion = () => document.body.classList.toggle('no-motion', settings.m
 const saveSettings = () => {
   state.settings = settings;
   save();
+  try {
+    localStorage.setItem(BOOK_KEY, settings.book);
+  } catch (e) {
+    // ignore
+  }
 };
 
 // --- xp, levels, learning week, badges -------------------------------------
@@ -349,6 +362,7 @@ const renderHome = () => {
   const last = state.days[state.days.length - 1];
   const away = last && Date.now() - new Date(last + 'T00:00:00').getTime() >= 7 * DAY;
 
+  document.querySelectorAll('input[data-book]').forEach((i) => (i.checked = i.value === settings.book));
   $('#hello-title').textContent = !started ? 'Hello!' : away ? 'Welcome back!' : last === today ? 'Nice to see you!' : 'Hello again!';
   $('#hello-text').textContent = !started
     ? 'Let’s learn your first words.'
@@ -391,7 +405,7 @@ const renderHome = () => {
 
 // --- setup screen ----------------------------------------------------------
 const renderSetup = () => {
-  document.querySelectorAll('input[name=book]').forEach((i) => (i.checked = i.value === settings.book));
+  document.querySelectorAll('input[data-book]').forEach((i) => (i.checked = i.value === settings.book));
   document.querySelectorAll('input[name=mode]').forEach((i) => (i.checked = i.value === settings.mode));
   $('#typing').checked = settings.typing;
   $('#motion').checked = settings.motion !== false;
@@ -440,8 +454,8 @@ const updateStart = () => {
   saveSettings();
 };
 
-document.querySelectorAll('input[name=book]').forEach((i) =>
-  i.addEventListener('change', () => { settings.book = i.value; keepBookUnits(); renderSetup(); }),
+document.querySelectorAll('input[data-book]').forEach((i) =>
+  i.addEventListener('change', () => { settings.book = i.value; keepBookUnits(); renderSetup(); renderHome(); }),
 );
 document.querySelectorAll('input[name=mode]').forEach((i) =>
   i.addEventListener('change', () => { settings.mode = i.value; renderSetup(); }),

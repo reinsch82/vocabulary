@@ -1,7 +1,7 @@
 /* global module, require */
 const fs = require('fs');
 const path = require('path');
-const { baseStyle, footer, nav } = require('./pageStyle');
+const { baseStyle, footer, nav, bookName, classSwitch } = require('./pageStyle');
 
 const escape = (str) =>
   String(str).replace(
@@ -16,12 +16,28 @@ const sections = [...document.querySelectorAll('section.unit')];
 
 const norm = (str) => str.toLowerCase().replace(/[’‘]/g, "'");
 
+// one class (= one book) at a time; shared with the trainer
+const BOOK_KEY = 'more-class';
+const bookInputs = [...document.querySelectorAll('input[data-book]')];
+let book = '';
+const setBook = (value, keepUnit) => {
+  book = value;
+  bookInputs.forEach((i) => (i.checked = i.value === book));
+  document.querySelectorAll('#unit option[data-book]').forEach((o) => (o.hidden = o.disabled = !!book && o.dataset.book !== book));
+  if (!keepUnit) $('#unit').value = '';
+  try {
+    localStorage.setItem(BOOK_KEY, book);
+  } catch (e) {
+    // ignore
+  }
+};
+
 const filter = () => {
   const q = norm($('#search').value.trim());
   const unit = $('#unit').value;
   let shown = 0;
   sections.forEach((section) => {
-    const unitMatch = !unit || section.id === unit;
+    const unitMatch = unit ? section.id === unit : !book || section.dataset.book === book;
     let rows = 0;
     section.querySelectorAll('tbody tr').forEach((tr) => {
       const match = unitMatch && (!q || norm(tr.textContent).includes(q));
@@ -50,6 +66,13 @@ const setShow = (show) => {
 };
 
 $('#search').addEventListener('input', filter);
+bookInputs.forEach((i) =>
+  i.addEventListener('change', () => {
+    setBook(i.value);
+    history.replaceState(null, '', location.pathname);
+    filter();
+  }),
+);
 $('#unit').addEventListener('change', () => {
   history.replaceState(null, '', $('#unit').value ? '#' + $('#unit').value : location.pathname);
   filter();
@@ -77,7 +100,18 @@ if (savedInput) savedInput.checked = true;
 setShow(savedInput ? saved : 'both');
 
 const hash = location.hash.slice(1);
-if (sections.some((s) => s.id === hash)) $('#unit').value = hash;
+const hashSection = sections.find((s) => s.id === hash);
+if (bookInputs.length) {
+  let chosen = '';
+  try {
+    chosen = localStorage.getItem(BOOK_KEY);
+  } catch (e) {
+    // ignore
+  }
+  const known = bookInputs.some((i) => i.value === chosen);
+  setBook(hashSection ? hashSection.dataset.book : known ? chosen : bookInputs[0].value, true);
+}
+if (hashSection) $('#unit').value = hash;
 filter();
 // the browser jumps to the #unit anchor after load; start at the top instead
 if (hash) window.addEventListener('load', () => window.scrollTo(0, 0));
@@ -86,13 +120,13 @@ if (hash) window.addEventListener('load', () => window.scrollTo(0, 0));
 const vocabPage = (units) => {
   const data = units.map((file) => {
     const json = JSON.parse(fs.readFileSync(path.resolve('src', `${file}.json`), 'utf8'));
-    return { id: file, name: json.name, words: json.words };
+    return { id: file, name: json.name, book: bookName(file), words: json.words };
   });
 
   const sections = data
     .map(
       (unit) => `
-  <section class="unit" id="${unit.id}">
+  <section class="unit" id="${unit.id}" data-book="${unit.book}">
     <h2>${escape(unit.name)}</h2>
     <table>
       <thead><tr><th>English</th><th>Deutsch</th><th>Example</th><th>Beispiel</th></tr></thead>
@@ -142,6 +176,7 @@ ${baseStyle}
   .seg label:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: -2px; }
   #tap-hint { flex-basis: 100%; margin: 0; }
   #count { margin-left: auto; }
+  .classes { max-width: 480px; margin-bottom: 4px; }
   h2 { font-size: 1.375rem; margin: 32px 0 8px; }
   section.unit { scroll-margin-top: 140px; } /* keep the heading clear of the sticky toolbar */
   table { width: 100%; border-collapse: separate; background: var(--surface); border: 2px solid var(--border); border-radius: 16px; overflow: hidden; border-spacing: 0; }
@@ -174,7 +209,7 @@ ${baseStyle}
     .hide-de tr:not(.peek) td.en.word::after { content: none; }
   }
   @media print {
-    .tools, .top a, footer { display: none; }
+    .tools, .top a, footer, .classes, .classes-label { display: none; }
     body { background: white; color: black; }
     table { border-radius: 0; }
     section { break-inside: auto; }
@@ -188,11 +223,13 @@ ${baseStyle}
     <h1>MORE! Word List</h1>
   </div>
 
+  ${classSwitch([...new Set(data.map((u) => u.book))], 'book')}
+
   <div class="tools">
     <input type="search" id="search" placeholder="Search English or Deutsch…" aria-label="Search">
     <select id="unit" aria-label="Unit">
       <option value="">All units</option>
-      ${data.map((u) => `<option value="${u.id}">${escape(u.name)}</option>`).join('\n      ')}
+      ${data.map((u) => `<option value="${u.id}" data-book="${u.book}">${escape(u.name)}</option>`).join('\n      ')}
     </select>
     <div class="seg" role="radiogroup" aria-label="Show">
       <label><input type="radio" name="show" value="both" checked>Both</label>

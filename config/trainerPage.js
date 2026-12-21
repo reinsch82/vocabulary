@@ -1,16 +1,10 @@
 /* global module, require, __dirname */
 const fs = require('fs');
 const path = require('path');
-const { baseStyle, footer, nav, pip, icons } = require('./pageStyle');
+const { baseStyle, footer, nav, pip, icons, bookName, classSwitch } = require('./pageStyle');
 
 // the browser part (home, unit selection, practice round, summary)
 const script = fs.readFileSync(path.resolve(__dirname, 'trainerApp.js'), 'utf8');
-
-// "more2-unit03" -> "MORE! 2"
-const bookName = (file) => {
-  const m = /^more(\d+)/.exec(file);
-  return m ? `MORE! ${m[1]}` : 'MORE!';
-};
 
 // "More! 1 - UNIT 1" -> "Unit 1"
 const shortName = (name) => {
@@ -82,8 +76,7 @@ const style = `
 
   /* unit selection */
   .seg { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; padding: 4px; margin: 12px 0 4px; border-radius: 16px; background: var(--accent-soft); }
-  .seg.books { grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); margin-bottom: 8px; }
-  .seg.books label { font: 600 1.0625rem var(--display); }
+  #setup .classes { margin: 12px 0 0; }
   .seg label { position: relative; min-height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 12px; font-size: 0.9375rem; font-weight: 700; cursor: pointer; text-align: center; }
   .seg input, .unit input, .switch input { position: absolute; opacity: 0; pointer-events: none; }
   .seg label:has(input:checked) { background: var(--surface); color: var(--link); box-shadow: 0 2px 0 var(--border); }
@@ -243,13 +236,6 @@ const trainerPage = (units, start = 'setup') => {
   });
 
   const books = [...new Set(data.map((u) => u.book))];
-  // only shown when there is more than one book
-  const bookSwitch =
-    books.length > 1
-      ? `<div class="seg books" role="radiogroup" aria-label="Book">
-      ${books.map((b) => `<label><input type="radio" name="book" value="${b}">${b}</label>`).join('\n      ')}
-    </div>`
-      : '';
 
   return `<!doctype html>
 <html lang="en">
@@ -269,6 +255,7 @@ ${baseStyle}${style}
       <span class="brand">MORE! Trainer</span>
       <span class="xp-chip" id="home-xp" hidden>${icons.star}<span id="home-xp-value"></span></span>
     </div>
+    ${classSwitch(books, 'home-book')}
     <div class="hello">
       ${pip('wave', 100)}
       <div>
@@ -315,7 +302,7 @@ ${footer}
       <h1>Choose your units</h1>
       <span><button class="link" id="all" type="button">All</button><button class="link" id="none" type="button">None</button></span>
     </div>
-    ${bookSwitch}
+    ${classSwitch(books, 'book', false)}
     <div class="seg" role="radiogroup" aria-label="What to practise">
       <label title="Words: Deutsch → English"><input type="radio" name="mode" value="de-en">DE → EN</label>
       <label title="Words: English → Deutsch"><input type="radio" name="mode" value="en-de">EN → DE</label>

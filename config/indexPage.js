@@ -1,7 +1,7 @@
 /* global module, require */
 const fs = require('fs');
 const path = require('path');
-const { baseStyle, footer, nav } = require('./pageStyle');
+const { baseStyle, footer, nav, className } = require('./pageStyle');
 const { trainerPage } = require('./trainerPage');
 const { vocabPage } = require('./vocabPage');
 
@@ -55,7 +55,7 @@ const parentsPage = (units, versions) => {
   const cards = books
     .map(
       (book) => `
-  <h2 class="book-title">${escape(book)}</h2>
+  <h2 class="book-title" id="${book.replace(/\W+/g, '-').toLowerCase()}">${escape(className(book))} · ${escape(book)}</h2>
   <div class="grid">
 ${units.filter((file) => bookOf(file) === book).map(card).join('\n')}
   </div>`,
@@ -83,7 +83,8 @@ ${baseStyle}
     background: var(--surface); border: 2px solid var(--border);
     border-radius: 20px; padding: 20px;
   }
-  .book-title { margin: 32px 0 0; font-size: 1.5rem; }
+  .book-title { margin: 32px 0 0; font-size: 1.5rem; scroll-margin-top: 16px; }
+  .jump { display: flex; gap: 8px; flex-wrap: wrap; margin: 24px 0 0; }
   .card h2 { margin: 0; font-size: 1.25rem; }
   .meta { margin: 2px 0 16px; color: var(--muted); font-size: 0.875rem; }
   .pdfs { display: flex; gap: 8px; flex-wrap: wrap; }
@@ -98,7 +99,7 @@ ${baseStyle}
   .apps li + li { margin-top: 2px; }
   section h2 { font-size: 1.25rem; margin: 0 0 8px; }
   section ul { padding-left: 20px; }
-  @media print { .apps, .apps-label, .practice, .hero-cta, section { display: none; } }
+  @media print { .apps, .apps-label, .practice, .hero-cta, .jump, section { display: none; } }
 </style>
 </head>
 <body class="has-nav">
@@ -113,6 +114,7 @@ ${baseStyle}
     </div>
   </header>
 
+  <p class="jump">${books.map((b) => `<a class="btn small secondary" href="#${b.replace(/\W+/g, '-').toLowerCase()}">${escape(className(b))} · ${escape(b)}</a>`).join('\n    ')}</p>
 ${cards}
 
   <section>
