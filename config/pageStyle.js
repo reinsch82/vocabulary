@@ -195,10 +195,42 @@ const icons = {
     '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
 };
 
+// Visit counter: the site code of a GoatCounter account (https://www.goatcounter.com), e.g. 'vocabulary'
+// for vocabulary.goatcounter.com. Empty = no counting and no request to another server.
+// GoatCounter sets no cookies. The visible number needs "Allow adding visitor counts on your website"
+// to be switched on in the GoatCounter site settings.
+const GOATCOUNTER = 'vocabulary';
+
+// the trainer page has the footer on more than one screen: count and load only once
+const visits = GOATCOUNTER
+  ? `<br>
+    <span class="visits" hidden></span>
+    <script>
+      if (!window.visitsLoaded) {
+        window.visitsLoaded = true;
+        const counter = document.createElement('script');
+        counter.async = true;
+        counter.dataset.goatcounter = 'https://${GOATCOUNTER}.goatcounter.com/count';
+        counter.src = 'https://gc.zgo.at/count.js';
+        document.head.appendChild(counter);
+        fetch('https://${GOATCOUNTER}.goatcounter.com/counter/TOTAL.json')
+          .then((r) => (r.ok ? r.json() : null))
+          .then((d) => {
+            if (!d || !d.count) return;
+            document.querySelectorAll('.visits').forEach((el) => {
+              el.textContent = d.count + ' visits';
+              el.hidden = false;
+            });
+          })
+          .catch(() => {}); // counter unreachable or blocked: the line just stays hidden
+      }
+    </script>`
+  : '';
+
 const footer = `
   <footer>
     Vocabulary lists by Wolfgang Jungmayer (<a href="https://github.com/lemon3/vocabulary">lemon3/vocabulary</a>), MIT License.<br>
-    German example sentences, worksheets and online trainer by Reinhold Degenfellner (<a href="https://github.com/reinsch82/vocabulary">reinsch82/vocabulary</a>).
+    German example sentences, worksheets and online trainer by Reinhold Degenfellner (<a href="https://github.com/reinsch82/vocabulary">reinsch82/vocabulary</a>).${visits}
   </footer>`;
 
 // "more2-unit03" -> "MORE! 2"
